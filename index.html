@@ -289,6 +289,10 @@
                 <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/tazza.jpg?v=13" data-avatar="tazza" alt="" width="20" height="20" class="w-5 h-5 rounded-full object-cover" />
                 Tazza
               </button>
+              <button type="button" onclick="focusPavilionAgent('rudolph')" id="pav-btn-rudolph" class="pav-pill px-2.5 py-2 rounded-lg border text-xs font-semibold min-h-[44px] shrink-0 inline-flex items-center gap-1.5 transition">
+                <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/rudolph.jpg?v=13" data-avatar="rudolph" alt="" width="20" height="20" class="w-5 h-5 rounded-full object-cover" />
+                Rudolph
+              </button>
             </div>
 
             <!-- Live Specialist-at-Work Mini Studio Drawer (opens when a specialist is clicked in the 3D Pavilion) -->
@@ -423,7 +427,7 @@
       </div>
 
       <!-- Horizontal Agency Call Sheet (44px+ touch targets, zero truncation) -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" role="tablist" aria-label="Agency specialists and hiring">
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2" role="tablist" aria-label="Agency specialists and hiring">
         <button type="button" role="tab" aria-selected="true" onclick="selectAgent('aida')" id="ag-btn-aida" class="ag-btn flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
           <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/aida.jpg?v=13" data-avatar="aida" alt="" width="38" height="38" class="w-9 h-9 rounded-full object-cover border border-[var(--border)] shrink-0" />
           <div>
@@ -466,7 +470,14 @@
             <div class="text-[11px] opacity-85 leading-tight mt-0.5">Coffee</div>
           </div>
         </button>
-        <button type="button" role="tab" aria-selected="false" onclick="selectAgent('newhire')" id="ag-btn-newhire" class="ag-btn col-span-2 sm:col-span-2 lg:col-span-1 flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
+        <button type="button" role="tab" aria-selected="false" onclick="selectAgent('rudolph')" id="ag-btn-rudolph" class="ag-btn flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
+          <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/rudolph.jpg?v=13" data-avatar="rudolph" alt="" width="38" height="38" class="w-9 h-9 rounded-full object-cover border border-[var(--border)] shrink-0" />
+          <div>
+            <div class="font-bold text-sm leading-tight">Rudolph</div>
+            <div class="text-[11px] opacity-85 leading-tight mt-0.5">Gifting</div>
+          </div>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="selectAgent('newhire')" id="ag-btn-newhire" class="ag-btn flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
           <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/server_icon.jpg?v=13" data-avatar="pavilion" alt="" width="38" height="38" class="w-9 h-9 rounded-full object-cover border border-[var(--border)] shrink-0" />
           <div>
             <div class="font-bold text-sm leading-tight">+ New Hire</div>
@@ -978,7 +989,7 @@
         img.src = getAvatarUrl(key);
       });
     }
-    const SCENE_KEYS = ['aida', 'cookie', 'scout', 'sterling', 'sloan', 'tazza', 'newhire'];
+    const SCENE_KEYS = ['aida', 'cookie', 'scout', 'sterling', 'sloan', 'tazza', 'rudolph', 'newhire'];
     function bindScenes(root = document) {
       root.querySelectorAll('img[data-scene]').forEach(img => {
         const key = img.getAttribute('data-scene');
@@ -1090,8 +1101,21 @@
         discordBubble: '#coffee · "Dial in new Ethiopian washed bag"',
         toolSatellite: 'Fellow Aiden Brewer',
         qcStamp: 'QC · Brew Profile Sent ✓',
-        angle: (5 * Math.PI) / 3,
+        angle: (10 * Math.PI) / 7,
         tilt: -0.22
+      },
+      {
+        id: 'rudolph',
+        name: 'Rudolph',
+        role: 'Gift-Giving Guide · Field Notebook & Spoiler Firewall',
+        room: '#gifts',
+        shortRoom: '#gifts',
+        liveNote: 'Connecting saved breadcrumbs into 3 memory-anchored gift angles',
+        discordBubble: '#gifts · "Note for Mom: loved her dad\'s Sunday jazz vinyl"',
+        toolSatellite: 'Field Notebook DB',
+        qcStamp: 'QC · Spoiler Firewall ✓',
+        angle: (12 * Math.PI) / 7,
+        tilt: 0.16
       }
     ];
 
@@ -2039,8 +2063,39 @@
         allowed: ['Fellow Aiden Brewer', 'Roaster Web Lookup', 'House Binder (Bean Log)'],
         blocked: ['Kitchen & Instacart', 'Monarch Money', 'Calendars & Email']
       },
+      rudolph: {
+        deskNum: '07',
+        name: 'Rudolph',
+        role: 'Gift-Giving Guide',
+        rooms: '#gifts & private desks (partner surprises)',
+        sceneAlt: 'Editorial illustration of Rudolph in a sunlit walnut study with his leather Field Notebook, stationery card, and wrapped parcel',
+        studioCaption: 'Quiet Study · Field Notebook, Breadcrumbs & Card Notes',
+        summary: 'Captures casual voice-note and text breadcrumbs year-round, turns shared moments into memory-anchored or experiential gift concepts, drafts the "why" card note, and hands physical specs to Scout—with a code-enforced Spoiler Firewall separating Partner A and Partner B surprises.',
+        reelSteps: [
+          {
+            shortTab: '1. Breadcrumbs',
+            title: 'Zero-Friction Breadcrumbs',
+            detail: 'Files fleeting moments, quotes, and daily friction points into gifts.sqlite and keeps a shared-only index pinned in #gifts.',
+            focusX: 0.50, focusY: 0.86, scale: 1.15
+          },
+          {
+            shortTab: '2. Angles & Note',
+            title: 'Angles & Card Note',
+            detail: 'Offers distinct non-cliché angles (memory anchor, experience runway, quiet upgrade, gesture) and drafts the handwritten note.',
+            focusX: 0.75, focusY: 0.88, scale: 1.15
+          },
+          {
+            shortTab: '3. Spoiler Lock',
+            title: 'Code-Enforced Spoiler Firewall',
+            detail: 'Locks partner gift plans privately to Partner A or Partner B\'s desk and marks Scout handoffs private so nothing leaks.',
+            focusX: 0.90, focusY: 0.82, scale: 1.14
+          }
+        ],
+        allowed: ['Gifts Field Notebook DB', 'Shared Calendar (Read-Only)', 'Scout Taste & History (Read-Only)', 'Browserless Sub-Agents'],
+        blocked: ['Monarch Money', 'Personal Gmail', 'Kitchen & Instacart', 'Other Partner\'s Private Plans']
+      },
       newhire: {
-        deskNum: '07+',
+        deskNum: '08+',
         name: 'Commissioning a New Specialist',
         avatarKey: 'pavilion',
         role: 'Declarative Git Onboarding (60s Hot Reload)',
@@ -2449,6 +2504,15 @@
             ctx.arc(dialX, dialY, 14 + pulse * 4, 0, Math.PI * 2);
             ctx.stroke();
             drawFocusBrackets(ctx, w * 0.21, h * 0.74, w * 0.19, h * 0.44, pulse);
+          }
+
+        } else if (key === 'rudolph') {
+          if (step === 0) {
+            drawFocusBrackets(ctx, w * 0.50, h * 0.87, w * 0.30, h * 0.22, pulse);
+          } else if (step === 1) {
+            drawFocusBrackets(ctx, w * 0.75, h * 0.90, w * 0.18, h * 0.16, pulse);
+          } else {
+            drawFocusBrackets(ctx, w * 0.91, h * 0.82, w * 0.17, h * 0.24, pulse);
           }
 
         } else if (key === 'newhire') {
