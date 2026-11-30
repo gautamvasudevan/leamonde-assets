@@ -492,100 +492,100 @@
       </div>
     </section>
 
-    <!-- SECTION 3: AGENTIC MEMORY & PRIVACY (HIGH-CONTRAST EDITORIAL BAND + INTERACTIVE INSPECTORS) -->
+    <!-- SECTION 3: HOW THE HOUSE REMEMBERS (HIGH-CONTRAST EDITORIAL BAND + INTERACTIVE INSPECTORS) -->
     <section id="memory" class="reveal scroll-mt-20 rounded-2xl bg-[var(--band-bg)] text-[var(--band-fg)] border border-[var(--band-border)] p-5 sm:p-8 lg:p-10 space-y-10">
 
       <!-- Section Lead -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-end">
         <div class="lg:col-span-7 space-y-2">
-          <p class="text-xs font-semibold uppercase tracking-wider text-[#E5C583]">Agentic Memory &amp; Privacy</p>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#E5C583]">How the House Remembers</p>
           <h2 class="font-serif-display text-3xl sm:text-4xl font-normal tracking-tight leading-tight">
-            A house that remembers without blurring what belongs where.
+            Four places for memory, so nothing gets lost or bloated.
           </h2>
         </div>
         <p class="lg:col-span-5 text-sm text-[var(--band-muted)] leading-relaxed">
-          Every household fact has one authoritative store across four layers, from short-lived Discord threads to versioned Git Markdown and a local SQLite hybrid index. Private desks stay sealed behind a fail-closed firewall, while nightly sweeps expire seasonal notes and tidy the binder automatically.
+          Most AI assistants either forget everything once a chat closes or cram every note into every reply. We split memory into four clear buckets: the live chat you are in, a short family handbook you can edit yourself, a searchable history of past chats, and dedicated lists for groceries, gifts, and perks.
         </p>
       </div>
 
-      <!-- PART A: FOUR-LAYER STORAGE ARCHITECTURE & INTERACTIVE BOUNDARY INSPECTOR -->
+      <!-- PART A: FOUR MEMORY BUCKETS & INTERACTIVE INSPECTOR -->
       <div class="space-y-5">
         <!-- Editorial Architectural Cutaway Plate -->
         <div class="rounded-xl overflow-hidden border-2 border-[#0B101A] bg-[#141A24] shadow-sm">
           <div class="aspect-[16/9] w-full overflow-hidden bg-[#F8F5EE]">
-            <img src="https://gautamvasudevan.github.io/leamonde-assets/sections/memory-layers.jpg?v=1" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./sections/memory-layers.jpg?v=1';}" alt="Editorial architectural cutaway showing four household memory chambers: an Active Session desk with a 24H Reset turnstile, a Git House Binder shelf with an Until expiry hourglass, a Memory.sqlite card catalog with FTS5 and vector search, and a locked Privacy Firewall room separating Partner A and Partner B drawers above Domain Ledgers" width="1376" height="768" class="w-full h-full object-cover" decoding="async" />
+            <img src="https://gautamvasudevan.github.io/leamonde-assets/sections/memory-layers.jpg?v=2" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./sections/memory-layers.jpg?v=2';}" alt="Editorial architectural cutaway showing four household memory rooms: a live chat desk with a 24-hour reset turnstile, a family House Binder shelf with an expiry hourglass, a searchable card catalog for past conversations, and a locked private wing separating Partner A and Partner B drawers above live household lists" width="1376" height="768" class="w-full h-full object-cover" decoding="async" />
           </div>
           <div class="px-3.5 py-2.5 bg-[#141A24] text-[#F5F1E6] border-t border-[#C5A059]/45 flex flex-wrap items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider">
-            <span class="text-[#E5C583]">Four-Layer Memory Cutaway · Clear Source-of-Truth Boundaries</span>
-            <span class="text-[#D5CEC0]">Active Session · Git Binder · memory.sqlite · Domain Ledgers</span>
+            <span class="text-[#E5C583]">Four Memory Buckets · One Clear Home for Every Detail</span>
+            <span class="text-[#D5CEC0]">Current Chat · House Binder · Memory Archive · Live Lists</span>
           </div>
         </div>
 
-        <!-- 4 Layer Selector Tabs (44px+ touch targets, keyboard arrow support) -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2" role="tablist" aria-label="Memory storage layers" id="mem-layer-tabs">
+        <!-- 4 Bucket Selector Tabs (44px+ touch targets, keyboard arrow support) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2" role="tablist" aria-label="Household memory buckets" id="mem-layer-tabs">
           <button type="button" role="tab" aria-selected="false" aria-controls="mem-layer-panel" id="mem-layer-btn-session" onclick="selectMemoryLayer('session')" class="mem-layer-btn text-left rounded-xl border px-3.5 py-3 min-h-[56px] transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">01 · Working</div>
-            <div class="text-sm font-bold leading-snug mt-0.5">Active Session</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">01 · Right Now</div>
+            <div class="text-sm font-bold leading-snug mt-0.5">Current Chat</div>
           </button>
           <button type="button" role="tab" aria-selected="true" aria-controls="mem-layer-panel" id="mem-layer-btn-binder" onclick="selectMemoryLayer('binder')" class="mem-layer-btn text-left rounded-xl border px-3.5 py-3 min-h-[56px] transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">02 · Curated</div>
-            <div class="text-sm font-bold leading-snug mt-0.5">Git House Binder</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">02 · Always Known</div>
+            <div class="text-sm font-bold leading-snug mt-0.5">House Binder</div>
           </button>
           <button type="button" role="tab" aria-selected="false" aria-controls="mem-layer-panel" id="mem-layer-btn-archive" onclick="selectMemoryLayer('archive')" class="mem-layer-btn text-left rounded-xl border px-3.5 py-3 min-h-[56px] transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">03 · Episodic</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">03 · Past Chats</div>
             <div class="text-sm font-bold leading-snug mt-0.5">Memory Archive</div>
           </button>
           <button type="button" role="tab" aria-selected="false" aria-controls="mem-layer-panel" id="mem-layer-btn-domain" onclick="selectMemoryLayer('domain')" class="mem-layer-btn text-left rounded-xl border px-3.5 py-3 min-h-[56px] transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">04 · Structured</div>
-            <div class="text-sm font-bold leading-snug mt-0.5">Domain Ledgers</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider opacity-80">04 · Daily Lists</div>
+            <div class="text-sm font-bold leading-snug mt-0.5">Live Lists</div>
           </button>
         </div>
 
-        <!-- Asymmetric Layer Detail + Real Measured Evidence Panel -->
+        <!-- Asymmetric Bucket Detail + Concrete Evidence Panel -->
         <div id="mem-layer-panel" role="tabpanel" aria-live="polite" class="rounded-xl bg-[#101829] border border-[var(--band-border)] p-4 sm:p-6 fade-swap">
           <!-- Populated by JS -->
         </div>
       </div>
 
-      <!-- PART B: SELF-CLEANING MEMORY LOOP & INTERACTIVE GUARDRAIL TRACE -->
+      <!-- PART B: HOW IT STAYS CLEAN, ACCURATE & PRIVATE -->
       <div class="border-t border-[var(--band-border)] pt-8 space-y-5">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
           <div class="max-w-2xl space-y-1.5">
-            <p class="text-xs font-semibold uppercase tracking-wider text-[#E5C583]">Self-Cleaning Loop &amp; Guardrails</p>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#E5C583]">Keeping Memory Useful Over Time</p>
             <h3 class="font-serif-display text-2xl sm:text-3xl font-normal tracking-tight">
-              How memories stay accurate, private, and cheap to recall.
+              Four quiet habits that keep notes fresh and private.
             </h3>
           </div>
           <p class="text-xs font-semibold text-[var(--band-muted)] shrink-0">
-            Select a stage to inspect the live rule
+            Tap a habit to see a real example
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <!-- Left (6 cols): Editorial Mechanical Loop Plate -->
+          <!-- Left (6 cols): Editorial Loop Plate -->
           <div class="lg:col-span-6 rounded-xl overflow-hidden border-2 border-[#0B101A] bg-[#141A24] shadow-sm">
             <div class="aspect-[16/9] w-full overflow-hidden bg-[#F8F5EE]">
-              <img src="https://gautamvasudevan.github.io/leamonde-assets/sections/memory-lifecycle.jpg?v=1" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./sections/memory-lifecycle.jpg?v=1';}" alt="Editorial illustration of four connected memory safeguards: a 0.70 Proactive Recall dial tucked into an envelope above a sealed Cache cylinder, a Reconcile brass stamp filing superseded cards, an Auto-Expiry hourglass beside a calendar tray, and a 03:00 Tidy balance scale with an Anchor Check caliper and Git CAS seal" width="1376" height="768" class="w-full h-full object-cover" decoding="async" />
+              <img src="https://gautamvasudevan.github.io/leamonde-assets/sections/memory-lifecycle.jpg?v=2" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./sections/memory-lifecycle.jpg?v=2';}" alt="Editorial illustration of four household memory habits: recalling relevant past notes on cue, updating outdated cards when plans change, expiring seasonal notes with an hourglass, and running a verified 3 AM cleanup" width="1376" height="768" class="w-full h-full object-cover" decoding="async" />
             </div>
             <div class="px-3.5 py-2.5 bg-[#141A24] text-[#E5C583] border-t border-[#C5A059]/45 text-[11px] font-bold uppercase tracking-wider">
-              Proactive Recall (P &ge; 0.70) · Reconcile · Auto-Expiry · 03:00 Tidy &amp; CAS
+              Recall on Cue · Update Facts · Auto-Expire · 3 AM Cleanup
             </div>
           </div>
 
-          <!-- Right (6 cols): 4-Stage Interactive Trace Controls + Concrete Trace Card -->
+          <!-- Right (6 cols): 4-Habit Interactive Switcher + Plain-English Example Card -->
           <div class="lg:col-span-6 space-y-3 min-w-0">
-            <div class="grid grid-cols-2 gap-2" role="tablist" aria-label="Memory lifecycle mechanisms" id="mem-loop-tabs">
+            <div class="grid grid-cols-2 gap-2" role="tablist" aria-label="Memory upkeep habits" id="mem-loop-tabs">
               <button type="button" role="tab" aria-selected="true" aria-controls="mem-loop-panel" id="mem-loop-btn-recall" onclick="selectMemoryLoop('recall')" class="mem-loop-btn text-left rounded-xl border px-3 py-2.5 min-h-[48px] text-xs sm:text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-                1. Proactive Recall
+                1. Recall on Cue
               </button>
               <button type="button" role="tab" aria-selected="false" aria-controls="mem-loop-panel" id="mem-loop-btn-reconcile" onclick="selectMemoryLoop('reconcile')" class="mem-loop-btn text-left rounded-xl border px-3 py-2.5 min-h-[48px] text-xs sm:text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-                2. Retrieve &amp; Reconcile
+                2. Update Facts
               </button>
               <button type="button" role="tab" aria-selected="false" aria-controls="mem-loop-panel" id="mem-loop-btn-tidy" onclick="selectMemoryLoop('tidy')" class="mem-loop-btn text-left rounded-xl border px-3 py-2.5 min-h-[48px] text-xs sm:text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-                3. Auto-Expiry &amp; Tidy
+                3. Auto-Expire &amp; Cleanup
               </button>
               <button type="button" role="tab" aria-selected="false" aria-controls="mem-loop-panel" id="mem-loop-btn-privacy" onclick="selectMemoryLoop('privacy')" class="mem-loop-btn text-left rounded-xl border px-3 py-2.5 min-h-[48px] text-xs sm:text-sm font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C583]">
-                4. Privacy Firewall
+                4. Keep Secrets Separate
               </button>
             </div>
 
@@ -596,11 +596,11 @@
         </div>
       </div>
 
-      <!-- Compact Delivery Strip (Preserving Auto-Deploy Context Without Repeating Cards) -->
+      <!-- Compact Delivery Strip -->
       <div class="border-t border-[var(--band-border)] pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[var(--band-muted)]">
         <div>
-          <span class="font-bold text-[var(--band-fg)]">Safe Hot Reload &amp; Ops Log:</span>
-          Git binder edits hot-reload within 60 seconds without busting unrelated prompt caches, every memory mutation logs to a 30-day household-filtered <code>/ops memory recent</code> ledger, and the pull deployer rolls back automatically if any live self-test fails.
+          <span class="font-bold text-[var(--band-fg)]">Live Updates &amp; Safety Net:</span>
+          Any edit to the House Binder goes live within a minute, <code>/ops memory recent</code> shows a 30-day log of shared memory updates in Discord, and server updates roll back automatically if any live health check fails.
         </div>
       </div>
     </section>
@@ -1884,9 +1884,9 @@
       {
         id: 'storage',
         tier: 2,
-        title: 'Four Memory & Storage Layers',
-        sub: 'Git Binder · memory.sqlite · 6 Domain DBs · Session Logs',
-        detail: 'Scoped Git Markdown notes (reloaded every 60 seconds), a hybrid FTS5 + vector memory.sqlite archive, six structured domain SQLite databases (Kitchen, Shopping, Perks, Gifts, Collections, Usage), and per-thread working logs.'
+        title: 'Four Memory & List Stores',
+        sub: 'House Binder · Past Chat Archive · 6 Live Lists · Active Chats',
+        detail: 'Plain-text family notes in Git (reloaded every 60 seconds), a searchable archive of past conversations, six dedicated local lists (Kitchen, Shopping, Perks, Gifts, Collections, Spend), and active thread logs.'
       },
       {
         id: 'mcpjungle',
@@ -3039,111 +3039,103 @@
       }).join('');
     }
 
-    // 8. Section 3: Interactive Four-Layer Memory Inspector & Self-Cleaning Loop Trace
+    // 8. Section 3: Interactive Memory Buckets & Plain-English Upkeep Habits
     const MEMORY_LAYERS = {
       session: {
-        eyebrow: 'Layer 01 · Ephemeral Working Memory',
-        title: 'Active Discord sessions reset naturally, then hand off to the archive.',
-        path: 'state/sessions/*.db · lifecycle.json · carryover.json',
-        body: 'Live threads and channels hold the active conversation so specialists never lose context mid-task. Top-level channels reset 24 hours after the last human message, Discord threads close when archived, and long chats compact smoothly around 150,000 prompt tokens.',
-        authority: 'Current open conversation, compaction summaries, and one-line carry-over notes from throwaway briefings.',
-        boundary: 'Automated email watches, scheduled routines, and turns reading untrusted external pages are marked tainted so they cannot write durable memories or edit the House Binder.',
-        evidenceTitle: 'Lifecycle Mechanics on Disk',
+        eyebrow: '01 · Current Chat',
+        title: 'Chats stay sharp, then tidy up once you move on.',
+        body: 'While you are talking in a room or thread, the specialist keeps the full conversation in front of it. After 24 quiet hours (or once a Discord thread closes), the chat resets so replies stay fast and affordable, and a short recap is filed away in the background.',
+        whatLives: 'The active back-and-forth, a rolling summary if a thread runs very long, and quick notes from morning briefings.',
+        whatStaysOut: 'Automated email checks, scheduled routines, and pages read from the web cannot save permanent family notes on their own.',
+        evidenceTitle: 'How Chats Reset',
         evidenceType: 'specs',
         specs: [
-          { label: 'Top-level idle TTL', value: '24h after last human message' },
-          { label: 'Thread lifecycle', value: 'Ends on archive, revives via summary' },
-          { label: 'Background compact', value: '~150k tokens (keeps last 5 turns)' },
-          { label: 'Archive handoff', value: '<0.5 ms WAL enqueue to outbox' }
+          { label: 'Main rooms', value: 'Reset after 24 quiet hours' },
+          { label: 'Threads', value: 'Close on archive, resume from recap' },
+          { label: 'Long chats', value: 'Older turns summarize automatically' },
+          { label: 'Saving recaps', value: 'Runs in the background with zero wait' }
         ]
       },
       binder: {
-        eyebrow: 'Layer 02 · Curated Git Markdown',
-        title: 'Scoped per-specialist handbooks cut prompt bloat by up to 78%.',
-        path: 'knowledge/*.md · knowledge/private/&lt;partner&gt;.md',
-        body: 'Durable household rules, allergies, home specs, and seasonal schedules live in plain Git Markdown. Instead of loading the entire 20 KB binder into every prompt, each specialist declares its own binder pages alongside three core household files and fetches off-domain pages on demand via read_binder_page.',
-        authority: 'Sole source of truth for human-curated durable facts. Split prompt fingerprints let remember() commit to Git without invalidating active Gemini KV prompt caches.',
-        boundary: 'Passive background extraction never edits or overwrites Git Markdown. Repeatedly confirmed facts from chat only surface as nightly promotion suggestions in #ops.',
-        evidenceTitle: 'Measured Binder Prompt Reduction (Real Repo)',
+        eyebrow: '02 · House Binder',
+        title: 'Each specialist reads only the family notes for its own job.',
+        body: 'Standing household facts like food allergies, room dimensions, and kids\' schedules live in plain text files we can read or edit anytime in Git. Instead of making the coffee bot read 60 kitchen notes on every message, each desk loads only its own pages plus three family basics, and peeks at other pages only when asked.',
+        whatLives: 'Standing family rules, room measurements, preferences, and seasonal schedules with an end date. Saving a new note updates Git right away without slowing down the chat.',
+        whatStaysOut: 'Background chat recaps never rewrite your handbook on their own. When a fact keeps coming up across chats, the house suggests adding it in #ops so you decide.',
+        evidenceTitle: 'How Much Less Each Desk Reads at Startup',
         evidenceType: 'bars',
         bars: [
-          { agent: 'Tazza', cut: 78, note: 'coffee + core' },
-          { agent: 'Sloan', cut: 76, note: 'interiors + core' },
-          { agent: 'Rudolph', cut: 74, note: 'purchases + core' },
-          { agent: 'Sterling', cut: 71, note: 'purchases, shopping + core' },
-          { agent: 'Aida', cut: 71, note: 'unclaimed + core' },
-          { agent: 'Scout', cut: 67, note: 'shopping, interiors + core' },
+          { agent: 'Tazza', cut: 78, note: 'coffee + family basics' },
+          { agent: 'Sloan', cut: 76, note: 'interiors + family basics' },
+          { agent: 'Rudolph', cut: 74, note: 'gifts + family basics' },
+          { agent: 'Sterling', cut: 71, note: 'cards & shopping + basics' },
+          { agent: 'Aida', cut: 71, note: 'general house + basics' },
+          { agent: 'Scout', cut: 67, note: 'shopping & rooms + basics' },
           { agent: 'Cookie', cut: 15, note: 'keeps full kitchen profile' }
         ]
       },
       archive: {
-        eyebrow: 'Layer 03 · Hybrid SQLite Archive',
-        title: 'One local WAL database fuses exact keyword search with 768-dim vectors.',
-        path: 'state/memory.sqlite (episodes · memories · pending_episodes · memory_events)',
-        body: 'When a conversation ends or compacts, a background worker summarizes the episode, embeds it with gemini-embedding-001, and extracts lasting facts through Retrieve and Reconcile. A read-only content-hashed mirror of Git binder bullets lets recall_memory search curated rules and past conversations in one query.',
-        authority: 'Past conversation summaries, inferred semantic memories with supersession lineage, and the 30-day scrubbed memory_events audit ledger.',
-        boundary: 'recall_memory never queries structured domain SQLite databases (Kitchen, Shopping, Perks, Gifts, Collections). Cross-domain lookups always go through consult_staff.',
-        evidenceTitle: 'Inside state/memory.sqlite',
+        eyebrow: '03 · Past Chats',
+        title: 'Decisions from last month stay searchable long after a thread closes.',
+        body: 'When a conversation wraps up, the home server saves a short summary plus any lasting takeaways in a local archive. Later, staff can search past chats by both exact words and plain meaning, so you never have to remember which room or week something came up.',
+        whatLives: 'Summaries of closed conversations, takeaways picked up naturally from chat, and a 30-day log of what was remembered or changed.',
+        whatStaysOut: 'Live counts and structured lists (like pantry stock or private gift ideas) stay with their specialist instead of getting mixed into general search.',
+        evidenceTitle: 'How Search Works',
         evidenceType: 'specs',
         specs: [
-          { label: 'Search fusion', value: 'FTS5 BM25 + 768-dim cosine (RRF)' },
-          { label: 'SQL safety', value: 'visibility & expiry filtered before LIMIT' },
-          { label: 'Crash safety', value: 'pending_episodes outbox + purge guard' },
-          { label: 'Debug ledger', value: 'memory_events (30d / 2,000-row cap)' }
+          { label: 'Finding old chats', value: 'Matches both exact words and meaning' },
+          { label: 'Privacy filter', value: 'Shared and private notes never mix' },
+          { label: 'Deleted threads', value: 'Deleting a thread wipes its archive too' },
+          { label: 'Activity log', value: '30-day history via /ops memory recent' }
         ]
       },
       domain: {
-        eyebrow: 'Layer 04 · Structured Operational Databases',
-        title: 'Six local SQLite ledgers power live household tools and pinned boards.',
-        path: 'state/{kitchen,shopping,perks,gifts,collections,usage}.sqlite',
-        body: 'Transactional lists, counts, and pinned Discord boards belong in typed tables rather than prose notes. Each specialist owns its own SQLite file and enforces domain-specific rules in Python code, from live pantry inventory to Rudolph\'s gift Spoiler Firewall.',
-        authority: 'Authoritative state for live household inventories, shopping shortlists, credit card benefit cycles, gift plans, custom collections, and token spend.',
-        boundary: 'Domain tables stay private to their owning specialist tools and backstage consult_staff calls so domain safety rules can never be bypassed by generic memory recall.',
-        evidenceTitle: 'Six On-Premises Domain Ledgers',
+        eyebrow: '04 · Live Lists',
+        title: 'Things that change every day live in real lists, not prose notes.',
+        body: 'Trying to track groceries, pantry stock, or expiring credit card perks inside text paragraphs gets messy fast. Each specialist keeps its own structured local list on the home server, which also powers the pinned summary boards inside Discord.',
+        whatLives: 'Pantry stock, weekly dinner plans, product research, credit card benefit cycles, gift ideas, custom collections, and monthly cloud spend.',
+        whatStaysOut: 'Every list stays behind its specialist\'s own rules, so general chat search can never accidentally spoil a surprise gift or quote stale pantry counts.',
+        evidenceTitle: 'Six Dedicated Lists on the Home Server',
         evidenceType: 'specs',
         specs: [
-          { label: 'kitchen.sqlite', value: 'Pantry, weekly menu, grocery list, leftovers' },
-          { label: 'shopping.sqlite', value: 'Research dossiers, taste signals, purchases' },
-          { label: 'perks.sqlite', value: 'Card credits, reset cycles, Monarch sync' },
-          { label: 'gifts.sqlite', value: 'Gift plans & breadcrumbs (Spoiler Firewall)' },
-          { label: 'collections.sqlite', value: 'Self-serve specialist schemas & photo memory' },
-          { label: 'usage.sqlite', value: 'Per-model tokens, spend cap & #ops board' }
+          { label: 'Kitchen', value: 'Pantry stock, weekly menu, groceries, leftovers' },
+          { label: 'Shopping', value: 'Product research, taste notes, past purchases' },
+          { label: 'Card Perks', value: 'Statement credits, reset dates, recurring bills' },
+          { label: 'Gifting', value: 'Gift ideas & partner-only surprise firewall' },
+          { label: 'Collections', value: 'Custom lists & photo logs for new specialists' },
+          { label: 'Spend', value: 'Daily token counts & monthly cloud cap' }
         ]
       }
     };
 
     const MEMORY_LOOPS = {
       recall: {
-        badge: 'Stage 01 · Proactive Preamble Recall',
-        title: 'Recalled context joins the user turn so the prompt cache stays warm.',
-        trigger: 'Partner A in #lobby: "What was that patio chair brand we ruled out last month?"',
-        gate: 'gemini-decision-1 scores P >= 0.70 inside the switchboard call (zero extra round-trip)',
-        action: 'Hybrid FTS5 + vector search retrieves top 3 hits outside Aida\'s loaded binder and prepends them to the user message preamble instead of mutating the system prompt.',
-        why: 'Keeping the system prompt byte-identical preserves Gemini KV caching. Backstage QC also marks recall_memory as a sink tool so stale URLs from old chats can never self-ground fresh product claims.'
+        badge: 'Habit 01 · Recall on Cue',
+        title: 'Past context shows up when you need it, without bogging down normal chats.',
+        example: 'Partner A in #lobby: "What was that patio chair brand we ruled out last month?"',
+        happens: 'A quick check spots that the question refers to past history, pulls the top three matching memories from closed chats, and tucks them right into that message before the specialist replies.',
+        why: 'Everyday questions stay fast and cheap, you rarely have to remind staff to look back, and links recalled from old chats still have to be re-checked live before anyone recommends buying them.'
       },
       reconcile: {
-        badge: 'Stage 02 · Automatic Retrieve & Reconcile',
-        title: 'New facts supersede outdated rows or split partial updates automatically.',
-        trigger: 'Ended thread: "Actually, we moved trash and recycling pickup to Fridays now."',
-        gate: 'Retrieves top 8 active rows strictly inside WHERE visibility = ? (fast-path skips LLM if no lexical hit and cosine < 0.55)',
-        action: 'Marks both older trash and recycling memories valid_until = now, writes lineage rows to memory_supersedes, and supports splitting compound preferences when only one person changes.',
-        why: 'Agents never have to guess opaque memory IDs, duplicates increment confirmed_count at most once per channel per day, and curated Git binder rows are strictly immutable here.'
+        badge: 'Habit 02 · Update Facts',
+        title: 'When family plans change, outdated memories step aside automatically.',
+        example: 'In #lobby: "Actually, trash and recycling pickup both moved to Fridays now."',
+        happens: 'Before saving the new schedule, the archive checks related memories, retires both old pickup days, and links the new fact to what it replaced. If only one person\'s preference changes, it splits the note instead of erasing the whole thing.',
+        why: 'You stop getting contradictory answers from two months ago, you do not have to hunt down old notes to delete them, and hand-edited family handbook pages are never silently overwritten.'
       },
       tidy: {
-        badge: 'Stage 03 · Temporal Expiry & 03:00 Tidy',
-        title: 'Seasonal notes expire at local midnight and the binder cleans itself safely.',
-        trigger: 'remember("Fall soccer runs Saturdays at 10am", topic="kids", until="2026-12-19")',
-        gate: '90s write debouncer + 03:00 local sweep -> deterministic prune first -> LLM tidy only at >= 15 bullets or >= 2,500 chars',
-        action: 'Read-time filters hide expired "; until" lines the moment midnight passes. Nightly tidy physically removes them, resolves contradictions toward the latest date, checks >= 72% proper-noun anchor retention, and commits via Git Compare-And-Swap.',
-        why: 'Pure Git CAS aborts cleanly if a human edits the file mid-run, and pre-refresh SHA stamping guarantees the consolidator never triggers an infinite commit loop.'
+        badge: 'Habit 03 · Expire & 3 AM Cleanup',
+        title: 'Seasonal schedules vanish on time, and the binder tidies itself at night.',
+        example: '"Remember that fall soccer runs Saturdays at 10 AM through December 19."',
+        happens: 'The note saves with a December 19 end date. At midnight after that date, specialists stop seeing it immediately. After edits settle, and again every night at 3 AM, a cleanup pass removes expired lines, merges duplicates, and organizes long pages.',
+        why: 'Before saving any cleanup to Git, a safety check confirms no names, links, or active dates were dropped, and steps aside if either partner edited the file at the same time.'
       },
       privacy: {
-        badge: 'Stage 04 · Fail-Closed Privacy Firewall',
-        title: 'Private desks, private threads, and partner surprises never cross boundaries.',
-        trigger: 'Partner B inspects a personal specialist in #staff-room or chats inside #partner-b-desk',
-        gate: 'VISIBILITY_BLOCKED sentinel + SQL visibility scoping + secret scrubbing before any disk write',
-        action: 'Private desks store under private:partner-b; private threads in shared channels and conflicting-owner turns fail closed to blocked. Private binders consolidate silently with bare "Tidy private notes" commits and zero #ops output.',
-        why: 'Secrets, 1Password op:// paths, API keys, and Bearer tokens are scrubbed across Markdown, SQLite, and logs, and /ops memory recent filters strictly to household-scoped events.'
+        badge: 'Habit 04 · Keep Secrets Separate',
+        title: 'Private desks, private threads, and gift surprises stay strictly walled off.',
+        example: 'Partner B asks about a personal appointment or medical bill in #partner-b-desk.',
+        happens: 'Private desk chats and notes stay in that partner\'s own locked bucket and never show up in shared rooms, the other partner\'s desk, or #ops summaries. Private threads inside shared rooms stay out of shared memory altogether.',
+        why: 'Passwords, API keys, and vault links are stripped before anything is saved, private notes tidy themselves quietly with nothing posted to #ops, and Discord\'s memory log shows only shared household events.'
       }
     };
 
@@ -3176,7 +3168,7 @@
                     <span class="font-bold text-[#F5F1E6]">${b.agent} <span class="font-normal text-[var(--band-muted)]">(${b.note})</span></span>
                     <span class="font-mono font-bold text-[#E5C583] shrink-0">-${b.cut}%</span>
                   </div>
-                  <div class="h-2 rounded-full bg-[#1E2C47] overflow-hidden" role="img" aria-label="${b.agent} binder prompt reduced by ${b.cut} percent">
+                  <div class="h-2 rounded-full bg-[#1E2C47] overflow-hidden" role="img" aria-label="${b.agent} reads ${b.cut} percent less at startup">
                     <div class="h-full rounded-full bg-[#D4B375]" style="width: ${b.cut}%"></div>
                   </div>
                 </div>
@@ -3204,17 +3196,16 @@
             <div class="space-y-1">
               <div class="text-xs font-bold uppercase tracking-wider text-[#E5C583]">${data.eyebrow}</div>
               <h3 class="font-serif-display text-xl sm:text-2xl font-normal text-[#F5F1E6] leading-snug">${data.title}</h3>
-              <div class="text-xs font-mono text-[#D5CEC0] break-words pt-0.5">${data.path}</div>
             </div>
             <p class="text-xs sm:text-sm text-[var(--band-muted)] leading-relaxed">${data.body}</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-[var(--band-border)] text-xs">
               <div class="space-y-1">
-                <div class="font-bold text-[#F5F1E6]">Source of Truth</div>
-                <p class="text-[var(--band-muted)] leading-relaxed">${data.authority}</p>
+                <div class="font-bold text-[#F5F1E6]">What goes here</div>
+                <p class="text-[var(--band-muted)] leading-relaxed">${data.whatLives}</p>
               </div>
               <div class="space-y-1">
-                <div class="font-bold text-[#E5C583]">Hard Boundary</div>
-                <p class="text-[var(--band-muted)] leading-relaxed">${data.boundary}</p>
+                <div class="font-bold text-[#E5C583]">What stays out</div>
+                <p class="text-[var(--band-muted)] leading-relaxed">${data.whatStaysOut}</p>
               </div>
             </div>
           </div>
@@ -3249,16 +3240,12 @@
           <h4 class="font-serif-display text-lg sm:text-xl font-normal text-[#F5F1E6] leading-snug">${d.title}</h4>
         </div>
         <div class="rounded-lg bg-[#182338] border border-[var(--band-border)] px-3.5 py-2.5 text-xs text-[#F5F1E6] leading-relaxed">
-          <span class="font-bold text-[#E5C583] uppercase tracking-wider text-[11px] block mb-0.5">Example Trigger</span>
-          <span>${d.trigger}</span>
+          <span class="font-bold text-[#E5C583] uppercase tracking-wider text-[11px] block mb-0.5">In Discord</span>
+          <span>${d.example}</span>
         </div>
-        <div class="space-y-2 text-xs leading-relaxed">
-          <div>
-            <span class="font-bold text-[#F5F1E6]">Gate: </span>
-            <span class="font-mono text-[#E5C583] break-words">${d.gate}</span>
-          </div>
-          <p class="text-[var(--band-muted)]">${d.action}</p>
-          <p class="text-[#F5F1E6] pt-2 border-t border-[var(--band-border)]"><span class="font-bold text-[#E5C583]">Why: </span>${d.why}</p>
+        <div class="space-y-2.5 text-xs sm:text-sm leading-relaxed">
+          <p class="text-[var(--band-muted)]"><span class="font-bold text-[#F5F1E6]">What happens: </span>${d.happens}</p>
+          <p class="text-[#F5F1E6] pt-2.5 border-t border-[var(--band-border)]"><span class="font-bold text-[#E5C583]">Why it matters: </span>${d.why}</p>
         </div>
       `;
       panel.classList.remove('fade-swap');
