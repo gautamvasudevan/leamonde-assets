@@ -15,6 +15,7 @@ Public assets, icons, avatars, and the interactive **[Architecture Overview (`in
 | **Cookie** | Personal Chef | [`avatars/cookie.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/cookie.jpg) |
 | **Sterling** | Cards, Perks & Travel Strategist | [`avatars/sterling.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/sterling.jpg) |
 | **Rudolph** | Gift-Giving Guide & Field Notebook Keeper | [`avatars/rudolph.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/rudolph.jpg) |
+| **Margaux** | Dining Concierge, Food Nerd & Sommelier | [`avatars/margaux.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/margaux.jpg) |
 | **Lea Monde Crest** | Discord Bot Profile | [`avatars/crest.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/crest.jpg) |
 | **Lea Monde Server Icon** | Discord Server Logo (Atelier Pavilion) | [`avatars/server_icon.jpg`](https://raw.githubusercontent.com/gautamvasudevan/leamonde-assets/main/avatars/server_icon.jpg) |
 

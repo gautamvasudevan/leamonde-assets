@@ -293,6 +293,10 @@
                 <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/rudolph.jpg?v=13" data-avatar="rudolph" alt="" width="20" height="20" class="w-5 h-5 rounded-full object-cover" />
                 Rudolph
               </button>
+              <button type="button" onclick="focusPavilionAgent('margaux')" id="pav-btn-margaux" class="pav-pill px-2.5 py-2 rounded-lg border text-xs font-semibold min-h-[44px] shrink-0 inline-flex items-center gap-1.5 transition">
+                <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/margaux.jpg?v=13" data-avatar="margaux" alt="" width="20" height="20" class="w-5 h-5 rounded-full object-cover" />
+                Margaux
+              </button>
             </div>
 
             <!-- Live Specialist-at-Work Mini Studio Drawer (opens when a specialist is clicked in the 3D Pavilion) -->
@@ -475,6 +479,13 @@
           <div>
             <div class="font-bold text-sm leading-tight">Rudolph</div>
             <div class="text-[11px] opacity-85 leading-tight mt-0.5">Gifting</div>
+          </div>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="selectAgent('margaux')" id="ag-btn-margaux" class="ag-btn flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
+          <img src="https://gautamvasudevan.github.io/leamonde-assets/avatars/margaux.jpg?v=13" data-avatar="margaux" alt="" width="38" height="38" class="w-9 h-9 rounded-full object-cover border border-[var(--border)] shrink-0" />
+          <div>
+            <div class="font-bold text-sm leading-tight">Margaux</div>
+            <div class="text-[11px] opacity-85 leading-tight mt-0.5">Dining &amp; Wine</div>
           </div>
         </button>
         <button type="button" role="tab" aria-selected="false" onclick="selectAgent('newhire')" id="ag-btn-newhire" class="ag-btn flex items-center lg:flex-col lg:items-center lg:justify-center gap-2.5 lg:gap-1.5 p-2.5 lg:px-2 lg:py-3 rounded-xl border text-left lg:text-center min-h-[56px] transition">
@@ -1191,8 +1202,21 @@
         discordBubble: '#gifts · "Note for Mom: loved her dad\'s Sunday jazz vinyl"',
         toolSatellite: 'Field Notebook DB',
         qcStamp: 'QC · Spoiler Firewall ✓',
-        angle: (12 * Math.PI) / 7,
+        angle: (12 * Math.PI) / 8,
         tilt: 0.16
+      },
+      {
+        id: 'margaux',
+        name: 'Margaux',
+        role: 'Dining Concierge, Food Nerd & Sommelier · Live Tables & CellarTracker',
+        room: '#dining',
+        shortRoom: '#dining',
+        liveNote: 'Checking Resy, Tock & OpenTable slots and pairing a bottle from the cellar',
+        discordBubble: '#dining · "Cozy dinner near home with great cocktails tonight?"',
+        toolSatellite: 'Places · Resy/Tock · CellarTracker',
+        qcStamp: 'QC · Links & Diet Verified ✓',
+        angle: (14 * Math.PI) / 8,
+        tilt: -0.14
       }
     ];
 
@@ -2171,8 +2195,39 @@
         allowed: ['Gifts Field Notebook DB', 'Shared Calendar (Read-Only)', 'Scout Taste & History (Read-Only)', 'Browserless Sub-Agents'],
         blocked: ['Monarch Money', 'Personal Gmail', 'Kitchen & Instacart', 'Other Partner\'s Private Plans']
       },
+      margaux: {
+        deskNum: '08',
+        name: 'Margaux',
+        role: 'Dining Concierge, Food Nerd & Sommelier',
+        rooms: '#dining',
+        sceneAlt: 'Editorial illustration of Margaux in a sunlit bistro and sommelier corner with a burgundy wine glass and tasting notebook',
+        studioCaption: 'Front of House · Live Tables, Dining Notebook & CellarTracker',
+        summary: 'Curates Bay Area & travel dine-in spots and weeknight takeout tailored to household dietary craft, verifies live Resy/Tock/OpenTable availability with 1-click booking cards, pairs wines from a stateless CellarTracker bridge, and advises on restaurant lists, cocktails, and beer.',
+        reelSteps: [
+          {
+            shortTab: '1. Curate',
+            title: 'Food-Nerd Curation & Places',
+            detail: 'Combines saved Dining Notebook favorites, Google Places hours/drive-time/patio data, microclimate weather, and editorial dining research.',
+            focusX: 0.50, focusY: 0.84, scale: 1.15
+          },
+          {
+            shortTab: '2. Live Tables',
+            title: 'Live Tables & 1-Click Cards',
+            detail: 'Checks Resy, unified Tock, and OpenTable (via Reserve with Google) in parallel and posts Components V2 cards with verified 1-click booking links.',
+            focusX: 0.72, focusY: 0.86, scale: 1.15
+          },
+          {
+            shortTab: '3. Sommelier',
+            title: 'Stateless CellarTracker & Drinks',
+            detail: 'Queries live CellarTracker inventory lazily (zero DB duplication) for drinking-window pairings with home dinners, restaurant lists, cocktails, and beer.',
+            focusX: 0.88, focusY: 0.80, scale: 1.14
+          }
+        ],
+        allowed: ['Dining Notebook DB', 'Google Places API (New)', 'Resy / Tock / Reserve w/ Google', 'Stateless CellarTracker (Read-Only)', 'Kitchen Overview (Read-Only)'],
+        blocked: ['Auto-Booking / Credit Cards', 'Monarch Money', 'Personal Gmail', 'Calendar Writes']
+      },
       newhire: {
-        deskNum: '08+',
+        deskNum: '09+',
         name: 'Commissioning a New Specialist',
         avatarKey: 'pavilion',
         role: 'Declarative Git Onboarding (60s Hot Reload)',
