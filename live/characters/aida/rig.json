@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "character": "aida",
+  "default_room": "aida-study",
+  "width": 768,
+  "height": 1024,
+  "neck_pivot": {
+    "x": 382,
+    "y": 546
+  },
+  "torso_anchor": {
+    "x": 384,
+    "y": 980
+  },
+  "eye_center": {
+    "x": 373,
+    "y": 393
+  },
+  "mouth_center": {
+    "x": 371,
+    "y": 481
+  },
+  "personality": {
+    "breath_px": 2.4,
+    "breath_period_ms": 4600,
+    "head_tilt_deg": 2.1,
+    "head_nod_px": 2.6,
+    "head_damping": 0.14,
+    "listen_nod_deg": 1.8,
+    "blink_min_ms": 3400,
+    "blink_max_ms": 5800,
+    "default_smile_bias": 0.25,
+    "brow_expressiveness": 0.55,
+    "sensibility": "Poised chief-of-staff precision with dry, understated warmth"
+  },
+  "cels": {
+    "blink": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 8,
+      "w": 184,
+      "h": 84,
+      "dx": 281,
+      "dy": 343
+    },
+    "thinking": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 8,
+      "w": 184,
+      "h": 84,
+      "dx": 281,
+      "dy": 343
+    },
+    "glance_notes": {
+      "kind": "eye",
+      "sx": 392,
+      "sy": 8,
+      "w": 184,
+      "h": 84,
+      "dx": 281,
+      "dy": 343
+    },
+    "brow_warm": {
+      "kind": "eye",
+      "sx": 584,
+      "sy": 8,
+      "w": 184,
+      "h": 84,
+      "dx": 281,
+      "dy": 343
+    },
+    "speak_soft": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 8,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    },
+    "speak_open": {
+      "kind": "mouth",
+      "sx": 8,
+      "sy": 100,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    },
+    "speak_wide": {
+      "kind": "mouth",
+      "sx": 200,
+      "sy": 100,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    },
+    "speak_oo": {
+      "kind": "mouth",
+      "sx": 392,
+      "sy": 100,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    },
+    "speak_ee": {
+      "kind": "mouth",
+      "sx": 584,
+      "sy": 100,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    },
+    "speak_fv": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 100,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 455
+    }
+  }
+}

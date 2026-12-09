@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "room": "aida-study",
+  "title": "The Command Study",
+  "width": 768,
+  "height": 1024,
+  "parallax": {
+    "bg": 0.45,
+    "character": 0.85,
+    "fg": 1.45
+  },
+  "evening_grade": {
+    "r": 0.94,
+    "g": 0.88,
+    "b": 0.78
+  },
+  "emitters": [
+    {
+      "type": "steam",
+      "x": 725,
+      "y": 798,
+      "scale": 0.95,
+      "label": "teacup"
+    },
+    {
+      "type": "lamp_glow",
+      "x": 148,
+      "y": 462,
+      "radius": 195,
+      "color": "#F5C97B",
+      "label": "brass_lamp"
+    },
+    {
+      "type": "sunbeams",
+      "x0": 560,
+      "y0": 140,
+      "x1": 768,
+      "y1": 740,
+      "label": "french_windows"
+    },
+    {
+      "type": "desk_focus",
+      "x": 455,
+      "y": 910,
+      "radius": 180,
+      "label": "house_binder"
+    }
+  ]
+}

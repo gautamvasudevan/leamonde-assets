@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "characters": {
+    "aida": {
+      "v": 1,
+      "files": [
+        "rig.json",
+        "torso.webp",
+        "head.webp",
+        "face_atlas.webp"
+      ]
+    }
+  },
+  "rooms": {
+    "aida-study": {
+      "v": 1,
+      "files": [
+        "room.json",
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp"
+      ]
+    }
+  }
+}
