@@ -1,13 +1,32 @@
 {
-  "version": 1,
+  "version": 2,
   "room": "aida-study",
   "title": "The Command Study",
+  "stage_width": 1536,
   "width": 768,
   "height": 1024,
+  "center_x": 350,
+  "stations": {
+    "desk": {
+      "cam_x": 350,
+      "char_x": 350,
+      "zoom": 1.0
+    },
+    "calendar": {
+      "cam_x": 20,
+      "char_x": 215,
+      "zoom": 0.96
+    },
+    "doorway": {
+      "cam_x": 720,
+      "char_x": 540,
+      "zoom": 0.98
+    }
+  },
   "parallax": {
     "bg": 0.45,
     "character": 0.85,
-    "fg": 1.45
+    "fg": 1.4
   },
   "evening_grade": {
     "r": 0.94,
@@ -20,22 +39,25 @@
       "x": 725,
       "y": 798,
       "scale": 0.95,
+      "space": "desk",
       "label": "teacup"
     },
     {
       "type": "lamp_glow",
-      "x": 148,
-      "y": 462,
-      "radius": 195,
+      "x": 520,
+      "y": 465,
+      "radius": 230,
       "color": "#F5C97B",
+      "space": "world",
       "label": "brass_lamp"
     },
     {
       "type": "sunbeams",
-      "x0": 560,
-      "y0": 140,
-      "x1": 768,
-      "y1": 740,
+      "x0": 950,
+      "y0": 110,
+      "x1": 1280,
+      "y1": 760,
+      "space": "world",
       "label": "french_windows"
     },
     {
@@ -43,6 +65,7 @@
       "x": 455,
       "y": 910,
       "radius": 180,
+      "space": "desk",
       "label": "house_binder"
     }
   ]

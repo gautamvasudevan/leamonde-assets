@@ -130,17 +130,46 @@
     "binder_write": {
       "fg_layer": "fg_no_pen",
       "over_fg": true,
-      "allow_lip_sync": false
+      "allow_lip_sync": false,
+      "station": "desk",
+      "min_hold_ms": 1500
     },
     "gesture": {
       "fg_layer": "fg",
       "over_fg": false,
-      "allow_lip_sync": true
+      "allow_lip_sync": true,
+      "station": "desk",
+      "min_hold_ms": 1600
     },
     "teacup": {
       "fg_layer": "fg_no_cup",
       "over_fg": false,
-      "allow_lip_sync": true
+      "allow_lip_sync": true,
+      "mid_pose": "teacup_mid",
+      "mid_ms": 150,
+      "station": "desk",
+      "min_hold_ms": 1900
+    },
+    "teacup_mid": {
+      "fg_layer": "fg_no_cup",
+      "over_fg": false,
+      "allow_lip_sync": true,
+      "station": "desk"
+    },
+    "calendar_turn": {
+      "fg_layer": "fg_no_pen",
+      "over_fg": false,
+      "allow_lip_sync": false,
+      "station": "calendar"
+    },
+    "calendar_check": {
+      "fg_layer": "fg_no_pen",
+      "over_fg": false,
+      "allow_lip_sync": false,
+      "mid_pose": "calendar_turn",
+      "mid_ms": 160,
+      "station": "calendar",
+      "min_hold_ms": 1700
     }
   }
 }

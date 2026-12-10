@@ -2,7 +2,7 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 3,
+      "v": 4,
       "files": [
         "rig.json",
         "torso.webp",
@@ -11,13 +11,16 @@
         "face_atlas.webp",
         "pose_binder_write.webp",
         "pose_gesture.webp",
-        "pose_teacup.webp"
+        "pose_teacup.webp",
+        "pose_teacup_mid.webp",
+        "pose_calendar_turn.webp",
+        "pose_calendar_check.webp"
       ]
     }
   },
   "rooms": {
     "aida-study": {
-      "v": 2,
+      "v": 4,
       "files": [
         "room.json",
         "bg_day.webp",
