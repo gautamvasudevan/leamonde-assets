@@ -6,7 +6,7 @@
   "height": 1024,
   "neck_pivot": {
     "x": 382,
-    "y": 546
+    "y": 540
   },
   "torso_anchor": {
     "x": 384,
@@ -123,6 +123,24 @@
       "h": 62,
       "dx": 307,
       "dy": 455
+    }
+  },
+  "collar_front": true,
+  "poses": {
+    "binder_write": {
+      "fg_layer": "fg_no_pen",
+      "over_fg": true,
+      "allow_lip_sync": false
+    },
+    "gesture": {
+      "fg_layer": "fg",
+      "over_fg": false,
+      "allow_lip_sync": true
+    },
+    "teacup": {
+      "fg_layer": "fg_no_cup",
+      "over_fg": false,
+      "allow_lip_sync": true
     }
   }
 }
