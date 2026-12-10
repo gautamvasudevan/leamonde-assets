@@ -40,7 +40,7 @@
       "version": 5
     },
     "cookie": {
-      "version": 1,
+      "version": 2,
       "files": [
         "face_atlas.webp",
         "head.webp",
