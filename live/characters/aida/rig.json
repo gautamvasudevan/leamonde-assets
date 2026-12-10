@@ -186,9 +186,9 @@
       "frame_ms": 90,
       "live_head": true,
       "fg_layer": "fg_no_cup",
-      "fg_swap_frame": 1,
-      "steam_end_x": 510,
-      "steam_end_y": 655,
+      "fg_swap_frame": 2,
+      "steam_end_x": 495,
+      "steam_end_y": 642,
       "min_hold_ms": 2000,
       "station": "desk"
     },

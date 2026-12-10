@@ -18,7 +18,8 @@
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "version": 8
     },
     "margaux": {
       "v": 3,
@@ -35,7 +36,8 @@
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "version": 4
     }
   },
   "rooms": {

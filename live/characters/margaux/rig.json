@@ -171,7 +171,7 @@
       "frame_ms": 90,
       "live_head": true,
       "fg_layer": "fg_no_cup",
-      "fg_swap_frame": 1,
+      "fg_swap_frame": 2,
       "min_hold_ms": 2100,
       "station": "desk"
     },
