@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "character": "scout",
+  "default_room": "scout-atelier",
+  "width": 768,
+  "height": 1024,
+  "collar_front": true,
+  "neck_pivot": {
+    "x": 383,
+    "y": 542
+  },
+  "torso_anchor": {
+    "x": 384,
+    "y": 980
+  },
+  "eye_center": {
+    "x": 376,
+    "y": 341
+  },
+  "mouth_center": {
+    "x": 383,
+    "y": 446
+  },
+  "cels": {
+    "blink": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 284,
+      "dy": 277
+    },
+    "thinking": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 284,
+      "dy": 277
+    },
+    "glance_notes": {
+      "kind": "eye",
+      "sx": 392,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 284,
+      "dy": 277
+    },
+    "brow_warm": {
+      "kind": "eye",
+      "sx": 584,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 284,
+      "dy": 277
+    },
+    "speak_soft": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 8,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    },
+    "speak_open": {
+      "kind": "mouth",
+      "sx": 8,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    },
+    "speak_wide": {
+      "kind": "mouth",
+      "sx": 200,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    },
+    "speak_oo": {
+      "kind": "mouth",
+      "sx": 392,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    },
+    "speak_ee": {
+      "kind": "mouth",
+      "sx": 584,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    },
+    "speak_fv": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 319,
+      "dy": 420
+    }
+  },
+  "poses": {},
+  "sequences": {
+    "gesture": {
+      "frames": 4,
+      "frame_ms": 80,
+      "live_head": true,
+      "fg_layer": "fg",
+      "min_hold_ms": 1700,
+      "station": "desk"
+    },
+    "teacup": {
+      "frames": 4,
+      "frame_ms": 90,
+      "live_head": true,
+      "fg_layer": "fg",
+      "min_hold_ms": 1900,
+      "station": "desk"
+    }
+  }
+}

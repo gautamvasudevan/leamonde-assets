@@ -38,6 +38,73 @@
         "torso.webp"
       ],
       "version": 5
+    },
+    "cookie": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
+    },
+    "tazza": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
+    },
+    "sloan": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "hair_front.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
+    },
+    "scout": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
+    },
+    "sterling": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
+    },
+    "rudolph": {
+      "version": 1,
+      "files": [
+        "face_atlas.webp",
+        "head.webp",
+        "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
+        "torso.webp"
+      ]
     }
   },
   "rooms": {
@@ -61,6 +128,64 @@
         "fg.webp",
         "fg_no_pen.webp",
         "fg_no_cup.webp"
+      ]
+    },
+    "cookie-kitchen": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "fg_no_cup.webp",
+        "room.json"
+      ]
+    },
+    "tazza-coffee-bar": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "room.json"
+      ]
+    },
+    "sloan-studio": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "fg_no_cup.webp",
+        "room.json"
+      ]
+    },
+    "scout-atelier": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "room.json"
+      ]
+    },
+    "sterling-study": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "fg_no_cup.webp",
+        "room.json"
+      ]
+    },
+    "rudolph-study": {
+      "version": 1,
+      "files": [
+        "bg_day.webp",
+        "bg_evening.webp",
+        "fg.webp",
+        "fg_no_cup.webp",
+        "room.json"
       ]
     }
   }
