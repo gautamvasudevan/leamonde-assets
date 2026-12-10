@@ -2,10 +2,8 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 6,
+      "v": 7,
       "files": [
-        "arm_gesture.webp",
-        "arm_teacup.webp",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
@@ -17,14 +15,14 @@
         "pose_teacup_mid.webp",
         "pose_write_mid.webp",
         "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
         "torso.webp"
       ]
     },
     "margaux": {
-      "v": 2,
+      "v": 3,
       "files": [
-        "arm_gesture.webp",
-        "arm_teacup.webp",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
@@ -34,6 +32,8 @@
         "pose_teacup_mid.webp",
         "pose_write_mid.webp",
         "rig.json",
+        "seq_gesture.webp",
+        "seq_teacup.webp",
         "torso.webp"
       ]
     }

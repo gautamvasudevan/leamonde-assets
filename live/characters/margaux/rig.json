@@ -165,36 +165,23 @@
       "station": "desk"
     }
   },
-  "arms": {
+  "sequences": {
     "teacup": {
-      "pivot": {
-        "x": 220,
-        "y": 910
-      },
-      "rest_dx": 70,
-      "rest_dy": 215,
-      "rest_rot": 2,
-      "enter_ms": 360,
-      "exit_ms": 340,
+      "frames": 4,
+      "frame_ms": 90,
+      "live_head": true,
       "fg_layer": "fg_no_cup",
-      "fg_swap_at": 0.14,
-      "swirl_deg": 2.0,
-      "swirl_px": 2.2,
-      "min_hold_ms": 2100
+      "fg_swap_frame": 1,
+      "min_hold_ms": 2100,
+      "station": "desk"
     },
     "gesture": {
-      "pivot": {
-        "x": 230,
-        "y": 910
-      },
-      "rest_dx": 24,
-      "rest_dy": 275,
-      "rest_rot": 18,
-      "enter_ms": 300,
-      "exit_ms": 300,
-      "voice_bob_px": 5.0,
-      "voice_tilt_deg": 2.4,
-      "min_hold_ms": 1800
+      "frames": 4,
+      "frame_ms": 80,
+      "live_head": true,
+      "fg_layer": "fg",
+      "min_hold_ms": 1700,
+      "station": "desk"
     }
   }
 }

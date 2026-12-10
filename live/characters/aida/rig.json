@@ -180,36 +180,25 @@
       "station": "desk"
     }
   },
-  "arms": {
+  "sequences": {
     "teacup": {
-      "pivot": {
-        "x": 640,
-        "y": 920
-      },
-      "rest_dx": 200,
-      "rest_dy": 128,
-      "rest_rot": -4,
-      "enter_ms": 360,
-      "exit_ms": 340,
+      "frames": 4,
+      "frame_ms": 90,
+      "live_head": true,
       "fg_layer": "fg_no_cup",
-      "fg_swap_at": 0.14,
-      "swirl_deg": 1.2,
-      "swirl_px": 1.6,
-      "min_hold_ms": 2000
+      "fg_swap_frame": 1,
+      "steam_end_x": 510,
+      "steam_end_y": 655,
+      "min_hold_ms": 2000,
+      "station": "desk"
     },
     "gesture": {
-      "pivot": {
-        "x": 210,
-        "y": 910
-      },
-      "rest_dx": 24,
-      "rest_dy": 275,
-      "rest_rot": 18,
-      "enter_ms": 290,
-      "exit_ms": 290,
-      "voice_bob_px": 4.5,
-      "voice_tilt_deg": 2.1,
-      "min_hold_ms": 1700
+      "frames": 4,
+      "frame_ms": 80,
+      "live_head": true,
+      "fg_layer": "fg",
+      "min_hold_ms": 1700,
+      "station": "desk"
     }
   }
 }
