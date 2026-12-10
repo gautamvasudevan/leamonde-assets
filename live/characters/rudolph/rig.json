@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "character": "rudolph",
   "default_room": "rudolph-study",
   "width": 768,
@@ -120,7 +120,7 @@
       "frame_ms": 90,
       "live_head": true,
       "fg_layer": "fg_no_cup",
-      "fg_swap_frame": 3,
+      "fg_swap_frame": 2,
       "min_hold_ms": 1900,
       "station": "desk"
     },

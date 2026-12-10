@@ -51,7 +51,7 @@
       ]
     },
     "tazza": {
-      "version": 1,
+      "version": 2,
       "files": [
         "face_atlas.webp",
         "head.webp",
@@ -62,7 +62,7 @@
       ]
     },
     "sloan": {
-      "version": 1,
+      "version": 2,
       "files": [
         "face_atlas.webp",
         "hair_front.webp",
@@ -96,7 +96,7 @@
       ]
     },
     "rudolph": {
-      "version": 1,
+      "version": 2,
       "files": [
         "face_atlas.webp",
         "head.webp",
@@ -179,7 +179,7 @@
       ]
     },
     "rudolph-study": {
-      "version": 1,
+      "version": 2,
       "files": [
         "bg_day.webp",
         "bg_evening.webp",

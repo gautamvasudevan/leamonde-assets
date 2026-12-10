@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -19,7 +19,7 @@
   },
   "mouth_center": {
     "x": 366,
-    "y": 493
+    "y": 479
   },
   "cels": {
     "blink": {
@@ -65,7 +65,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     },
     "speak_open": {
       "kind": "mouth",
@@ -74,7 +74,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     },
     "speak_wide": {
       "kind": "mouth",
@@ -83,7 +83,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     },
     "speak_oo": {
       "kind": "mouth",
@@ -92,7 +92,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     },
     "speak_ee": {
       "kind": "mouth",
@@ -101,7 +101,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     },
     "speak_fv": {
       "kind": "mouth",
@@ -110,7 +110,7 @@
       "w": 128,
       "h": 62,
       "dx": 302,
-      "dy": 467
+      "dy": 453
     }
   },
   "poses": {},
@@ -119,8 +119,7 @@
       "frames": 4,
       "frame_ms": 90,
       "live_head": true,
-      "fg_layer": "fg_no_cup",
-      "fg_swap_frame": 2,
+      "fg_layer": "fg",
       "min_hold_ms": 1900,
       "station": "desk"
     },
