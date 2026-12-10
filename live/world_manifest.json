@@ -18,17 +18,20 @@
       ]
     },
     "margaux": {
-      "v": 1,
+      "v": 2,
       "files": [
-        "rig.json",
-        "torso.webp",
-        "head.webp",
-        "hair_front.webp",
+        "arm_gesture.webp",
+        "arm_teacup.webp",
         "face_atlas.webp",
+        "hair_front.webp",
+        "head.webp",
         "pose_binder_write.webp",
         "pose_gesture.webp",
         "pose_teacup.webp",
-        "pose_teacup_mid.webp"
+        "pose_teacup_mid.webp",
+        "pose_write_mid.webp",
+        "rig.json",
+        "torso.webp"
       ]
     }
   },

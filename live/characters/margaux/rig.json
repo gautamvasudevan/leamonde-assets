@@ -132,7 +132,9 @@
       "over_fg": true,
       "allow_lip_sync": false,
       "station": "desk",
-      "min_hold_ms": 1500
+      "min_hold_ms": 1500,
+      "mid_pose": "write_mid",
+      "mid_ms": 150
     },
     "gesture": {
       "fg_layer": "fg",
@@ -155,6 +157,44 @@
       "over_fg": false,
       "allow_lip_sync": true,
       "station": "desk"
+    },
+    "write_mid": {
+      "fg_layer": "fg",
+      "over_fg": true,
+      "allow_lip_sync": false,
+      "station": "desk"
+    }
+  },
+  "arms": {
+    "teacup": {
+      "pivot": {
+        "x": 220,
+        "y": 910
+      },
+      "rest_dx": 70,
+      "rest_dy": 215,
+      "rest_rot": 2,
+      "enter_ms": 360,
+      "exit_ms": 340,
+      "fg_layer": "fg_no_cup",
+      "fg_swap_at": 0.14,
+      "swirl_deg": 2.0,
+      "swirl_px": 2.2,
+      "min_hold_ms": 2100
+    },
+    "gesture": {
+      "pivot": {
+        "x": 230,
+        "y": 910
+      },
+      "rest_dx": 24,
+      "rest_dy": 275,
+      "rest_rot": 18,
+      "enter_ms": 300,
+      "exit_ms": 300,
+      "voice_bob_px": 5.0,
+      "voice_tilt_deg": 2.4,
+      "min_hold_ms": 1800
     }
   }
 }
