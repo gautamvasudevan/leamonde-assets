@@ -19,7 +19,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "version": 8
+      "version": 9
     },
     "margaux": {
       "v": 3,
@@ -37,7 +37,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "version": 4
+      "version": 5
     }
   },
   "rooms": {
