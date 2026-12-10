@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "character": "margaux",
+  "default_room": "margaux-bistro",
+  "width": 768,
+  "height": 1024,
+  "neck_pivot": {
+    "x": 374,
+    "y": 556
+  },
+  "torso_anchor": {
+    "x": 384,
+    "y": 980
+  },
+  "eye_center": {
+    "x": 374,
+    "y": 389
+  },
+  "mouth_center": {
+    "x": 371,
+    "y": 492
+  },
+  "personality": {
+    "breath_px": 2.7,
+    "breath_period_ms": 4000,
+    "head_tilt_deg": 3.4,
+    "head_nod_px": 3.4,
+    "head_damping": 0.21,
+    "listen_nod_deg": 2.3,
+    "blink_min_ms": 2900,
+    "blink_max_ms": 5000,
+    "default_smile_bias": 0.45,
+    "brow_expressiveness": 0.9,
+    "sensibility": "Sharp, brisk Qu\u00e9b\u00e9cois food-nerd wit and expressive brow beats"
+  },
+  "cels": {
+    "blink": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 282,
+      "dy": 325
+    },
+    "thinking": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 282,
+      "dy": 325
+    },
+    "glance_notes": {
+      "kind": "eye",
+      "sx": 392,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 282,
+      "dy": 325
+    },
+    "brow_warm": {
+      "kind": "eye",
+      "sx": 584,
+      "sy": 8,
+      "w": 184,
+      "h": 98,
+      "dx": 282,
+      "dy": 325
+    },
+    "speak_soft": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 8,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    },
+    "speak_open": {
+      "kind": "mouth",
+      "sx": 8,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    },
+    "speak_wide": {
+      "kind": "mouth",
+      "sx": 200,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    },
+    "speak_oo": {
+      "kind": "mouth",
+      "sx": 392,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    },
+    "speak_ee": {
+      "kind": "mouth",
+      "sx": 584,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    },
+    "speak_fv": {
+      "kind": "mouth",
+      "sx": 776,
+      "sy": 114,
+      "w": 128,
+      "h": 62,
+      "dx": 307,
+      "dy": 466
+    }
+  },
+  "collar_front": true,
+  "poses": {
+    "binder_write": {
+      "fg_layer": "fg_no_pen",
+      "over_fg": true,
+      "allow_lip_sync": false,
+      "station": "desk",
+      "min_hold_ms": 1500
+    },
+    "gesture": {
+      "fg_layer": "fg",
+      "over_fg": false,
+      "allow_lip_sync": true,
+      "station": "desk",
+      "min_hold_ms": 1600
+    },
+    "teacup": {
+      "fg_layer": "fg_no_cup",
+      "over_fg": false,
+      "allow_lip_sync": true,
+      "mid_pose": "teacup_mid",
+      "mid_ms": 155,
+      "station": "desk",
+      "min_hold_ms": 1950
+    },
+    "teacup_mid": {
+      "fg_layer": "fg_no_cup",
+      "over_fg": false,
+      "allow_lip_sync": true,
+      "station": "desk"
+    }
+  }
+}
