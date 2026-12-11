@@ -2,7 +2,7 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 8,
+      "v": 9,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -20,6 +20,7 @@
         "pose_write_mid.webp",
         "rig.json",
         "robot_beep_boop.mp4",
+        "robot_track.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
@@ -27,7 +28,7 @@
       "version": 9
     },
     "margaux": {
-      "v": 5,
+      "v": 7,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -62,7 +63,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 2
+      "v": 3
     },
     "tazza": {
       "version": 2,
@@ -78,10 +79,10 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 7
+      "v": 8
     },
     "sloan": {
-      "v": 16,
+      "v": 17,
       "version": 9,
       "files": [
         "act1.mp4",
@@ -111,7 +112,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 2
+      "v": 3
     },
     "sterling": {
       "version": 1,
@@ -127,7 +128,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 3
+      "v": 4
     },
     "rudolph": {
       "version": 2,
@@ -143,12 +144,12 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 2
+      "v": 3
     }
   },
   "rooms": {
     "aida-study": {
-      "v": 5,
+      "v": 6,
       "files": [
         "bg_day.webp",
         "bg_day_loop.mp4",
@@ -229,7 +230,7 @@
         "room.json",
         "window_mask.png"
       ],
-      "v": 2
+      "v": 3
     },
     "sterling-study": {
       "version": 1,
@@ -257,7 +258,7 @@
         "room.json",
         "window_mask.png"
       ],
-      "v": 2
+      "v": 3
     }
   }
 }

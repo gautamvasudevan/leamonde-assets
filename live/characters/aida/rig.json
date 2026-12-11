@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "character": "aida",
   "default_room": "aida-study",
   "width": 768,
@@ -251,7 +251,7 @@
       "char_x": 383,
       "char_y": -305,
       "head_top_norm": 0.22656,
-      "size_bytes": 833313,
+      "size_bytes": 770819,
       "seam_diff_all": 2.709,
       "seam_diff_char": 3.876,
       "chroma_max_std": 0.878,
@@ -310,17 +310,19 @@
       "video_h": 720,
       "crop_x": 202,
       "crop_y": 0,
-      "crop_w": 870,
+      "crop_w": 886,
       "crop_h": 720,
       "draw_h": 1026,
       "char_x": 255,
       "char_y": -204,
       "head_top_norm": 0.22656,
-      "size_bytes": 501230,
-      "seam_diff_all": 2.456,
-      "seam_diff_char": 2.46,
-      "chroma_max_std": 1.164,
-      "fg_variant": "fg"
+      "size_bytes": 645171,
+      "seam_diff_all": 2.379,
+      "seam_diff_char": 2.39,
+      "chroma_max_std": 1.226,
+      "fg_variant": "fg",
+      "track_file": "robot_track.json",
+      "mean_jitter_px": 0.0
     }
   }
 }
