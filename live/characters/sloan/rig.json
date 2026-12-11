@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -116,8 +116,8 @@
   "poses": {},
   "sequences": {
     "teacup": {
-      "frames": 8,
-      "frame_ms": 48,
+      "frames": 9,
+      "frame_ms": 42,
       "live_head": true,
       "fg_layer": "fg",
       "min_hold_ms": 2400,
