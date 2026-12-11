@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -117,19 +117,23 @@
   "arms": {
     "teacup": {
       "pivot": {
-        "x": 620,
-        "y": 955
+        "x": 612,
+        "y": 932
       },
-      "rest_deg": 22,
-      "rest_dx": -4,
-      "rest_dy": 415,
+      "rest_deg": -10,
+      "rest_dx": -18,
+      "rest_dy": 285,
+      "rest_sx": 1.02,
+      "rest_sy": 0.64,
       "hold_deg": 0,
       "hold_dx": 0,
       "hold_dy": 0,
-      "sway_deg": 2.2,
+      "hold_sx": 1.0,
+      "hold_sy": 1.0,
+      "sway_deg": 2.0,
       "sway_period_ms": 2800,
-      "lift_ms": 620,
-      "lower_ms": 580,
+      "lift_ms": 680,
+      "lower_ms": 620,
       "min_hold_ms": 2600,
       "clip_y": 922,
       "fg_layer": "fg",
