@@ -58,5 +58,25 @@
       "y": 910,
       "radius": 170
     }
-  ]
+  ],
+  "videos": {
+    "day": {
+      "file": "bg_day_loop.mp4",
+      "frames": 96,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "size_bytes": 173311,
+      "seam_diff": 0.569
+    },
+    "evening": {
+      "file": "bg_evening_loop.mp4",
+      "frames": 96,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "size_bytes": 169786,
+      "seam_diff": 0.193
+    }
+  }
 }

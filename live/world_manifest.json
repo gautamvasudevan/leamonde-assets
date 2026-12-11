@@ -2,8 +2,12 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 7,
+      "v": 8,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
@@ -15,6 +19,7 @@
         "pose_teacup_mid.webp",
         "pose_write_mid.webp",
         "rig.json",
+        "robot_beep_boop.mp4",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
@@ -22,8 +27,12 @@
       "version": 9
     },
     "margaux": {
-      "v": 3,
+      "v": 4,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
@@ -42,13 +51,18 @@
     "cookie": {
       "version": 2,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "v": 2
     },
     "tazza": {
       "version": 2,
@@ -67,7 +81,7 @@
       "v": 7
     },
     "sloan": {
-      "v": 15,
+      "v": 16,
       "version": 9,
       "files": [
         "act1.mp4",
@@ -86,69 +100,94 @@
     "scout": {
       "version": 1,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "v": 2
     },
     "sterling": {
       "version": 1,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "v": 2
     },
     "rudolph": {
       "version": 2,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "v": 2
     }
   },
   "rooms": {
     "aida-study": {
-      "v": 4,
+      "v": 5,
       "files": [
-        "room.json",
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
+        "fg_no_cup.webp",
         "fg_no_pen.webp",
-        "fg_no_cup.webp"
+        "room.json",
+        "window_mask.png"
       ]
     },
     "margaux-bistro": {
-      "v": 1,
+      "v": 2,
       "files": [
-        "room.json",
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
+        "fg_no_cup.webp",
         "fg_no_pen.webp",
-        "fg_no_cup.webp"
+        "room.json",
+        "window_mask.png"
       ]
     },
     "cookie-kitchen": {
       "version": 1,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
         "fg_no_cup.webp",
-        "room.json"
-      ]
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     },
     "tazza-coffee-bar": {
       "version": 1,
@@ -183,30 +222,42 @@
       "version": 1,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
-        "room.json"
-      ]
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     },
     "sterling-study": {
       "version": 1,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
         "fg_no_cup.webp",
-        "room.json"
-      ]
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     },
     "rudolph-study": {
       "version": 2,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
         "fg_no_cup.webp",
-        "room.json"
-      ]
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     }
   }
 }

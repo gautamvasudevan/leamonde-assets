@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "character": "aida",
   "default_room": "aida-study",
   "width": 768,
@@ -39,90 +39,117 @@
       "sx": 8,
       "sy": 8,
       "w": 184,
-      "h": 84,
+      "h": 98,
       "dx": 281,
-      "dy": 343
+      "dy": 329
     },
     "thinking": {
       "kind": "eye",
       "sx": 200,
       "sy": 8,
       "w": 184,
-      "h": 84,
+      "h": 98,
       "dx": 281,
-      "dy": 343
+      "dy": 329
     },
     "glance_notes": {
       "kind": "eye",
       "sx": 392,
       "sy": 8,
       "w": 184,
-      "h": 84,
+      "h": 98,
       "dx": 281,
-      "dy": 343
+      "dy": 329
     },
     "brow_warm": {
       "kind": "eye",
       "sx": 584,
       "sy": 8,
       "w": 184,
-      "h": 84,
+      "h": 98,
       "dx": 281,
-      "dy": 343
+      "dy": 329
     },
     "speak_soft": {
       "kind": "mouth",
       "sx": 776,
       "sy": 8,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
-      "sy": 100,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "sy": 114,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
-      "sy": 100,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "sy": 114,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
-      "sy": 100,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "sy": 114,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
-      "sy": 100,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "sy": 114,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
-      "sy": 100,
-      "w": 128,
-      "h": 62,
-      "dx": 307,
-      "dy": 455
+      "sy": 114,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
+    },
+    "brow_composed": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 281,
+      "dy": 329
+    },
+    "eye_narrow_focus": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 281,
+      "dy": 329
+    },
+    "smirk_knowing": {
+      "kind": "mouth",
+      "sx": 392,
+      "sy": 220,
+      "w": 120,
+      "h": 74,
+      "dx": 311,
+      "dy": 461
     }
   },
   "collar_front": true,
@@ -199,6 +226,101 @@
       "fg_layer": "fg",
       "min_hold_ms": 1700,
       "station": "desk"
+    }
+  },
+  "bearded": false,
+  "glasses": false,
+  "expressions": [
+    "brow_composed",
+    "eye_narrow_focus",
+    "smirk_knowing"
+  ],
+  "videos": {
+    "call_loop": {
+      "file": "call_loop.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1920,
+      "video_h": 1080,
+      "crop_x": 576,
+      "crop_y": 0,
+      "crop_w": 800,
+      "crop_h": 1080,
+      "draw_h": 1539,
+      "char_x": 383,
+      "char_y": -305,
+      "head_top_norm": 0.22656,
+      "size_bytes": 833313,
+      "seam_diff_all": 2.709,
+      "seam_diff_char": 3.876,
+      "chroma_max_std": 0.878,
+      "fg_variant": "fg",
+      "track_file": "call_track.json",
+      "mean_jitter_px": 0.084
+    },
+    "act1": {
+      "file": "act1.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 142,
+      "crop_y": 0,
+      "crop_w": 818,
+      "crop_h": 720,
+      "draw_h": 1026,
+      "char_x": 255,
+      "char_y": -204,
+      "head_top_norm": 0.22656,
+      "size_bytes": 654746,
+      "seam_diff_all": 0.0,
+      "seam_diff_char": 0.0,
+      "chroma_max_std": 1.098,
+      "fg_variant": "fg_no_pen"
+    },
+    "act2": {
+      "file": "act2.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 384,
+      "crop_y": 0,
+      "crop_w": 544,
+      "crop_h": 720,
+      "draw_h": 1026,
+      "char_x": 255,
+      "char_y": -204,
+      "head_top_norm": 0.22656,
+      "size_bytes": 592433,
+      "seam_diff_all": 3.939,
+      "seam_diff_char": 3.324,
+      "chroma_max_std": 1.127,
+      "fg_variant": "fg_no_cup"
+    },
+    "robot_beep_boop": {
+      "file": "robot_beep_boop.mp4",
+      "stacked_alpha": true,
+      "frames": 96,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 202,
+      "crop_y": 0,
+      "crop_w": 870,
+      "crop_h": 720,
+      "draw_h": 1026,
+      "char_x": 255,
+      "char_y": -204,
+      "head_top_norm": 0.22656,
+      "size_bytes": 501230,
+      "seam_diff_all": 2.456,
+      "seam_diff_char": 2.46,
+      "chroma_max_std": 1.164,
+      "fg_variant": "fg"
     }
   }
 }

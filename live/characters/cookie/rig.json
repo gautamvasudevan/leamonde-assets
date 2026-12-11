@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "character": "cookie",
   "default_room": "cookie-kitchen",
   "width": 768,
@@ -62,55 +62,82 @@
       "kind": "mouth",
       "sx": 776,
       "sy": 8,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 304,
-      "dy": 352
+      "w": 120,
+      "h": 74,
+      "dx": 308,
+      "dy": 358
+    },
+    "delighted_crinkle": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 275,
+      "dy": 215
+    },
+    "taste_curious": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 275,
+      "dy": 215
+    },
+    "conspiratorial_squint": {
+      "kind": "eye",
+      "sx": 392,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 275,
+      "dy": 215
     }
   },
   "poses": {},
@@ -131,6 +158,80 @@
       "fg_layer": "fg",
       "min_hold_ms": 1700,
       "station": "desk"
+    }
+  },
+  "bearded": false,
+  "glasses": false,
+  "expressions": [
+    "delighted_crinkle",
+    "taste_curious",
+    "conspiratorial_squint"
+  ],
+  "videos": {
+    "call_loop": {
+      "file": "call_loop.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1920,
+      "video_h": 1080,
+      "crop_x": 632,
+      "crop_y": 0,
+      "crop_w": 728,
+      "crop_h": 1080,
+      "draw_h": 1282,
+      "char_x": 479,
+      "char_y": -75,
+      "head_top_norm": 0.0918,
+      "size_bytes": 1051734,
+      "seam_diff_all": 0.0,
+      "seam_diff_char": 0.0,
+      "chroma_max_std": 0.945,
+      "fg_variant": "fg",
+      "track_file": "call_track.json",
+      "mean_jitter_px": 0.051
+    },
+    "act1": {
+      "file": "act1.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 408,
+      "crop_y": 0,
+      "crop_w": 520,
+      "crop_h": 720,
+      "draw_h": 855,
+      "char_x": 319,
+      "char_y": -50,
+      "head_top_norm": 0.0918,
+      "size_bytes": 1072094,
+      "seam_diff_all": 2.979,
+      "seam_diff_char": 3.539,
+      "chroma_max_std": 1.109,
+      "fg_variant": "fg_no_cup"
+    },
+    "act2": {
+      "file": "act2.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 256,
+      "crop_y": 0,
+      "crop_w": 704,
+      "crop_h": 720,
+      "draw_h": 855,
+      "char_x": 319,
+      "char_y": -50,
+      "head_top_norm": 0.0918,
+      "size_bytes": 1185864,
+      "seam_diff_all": 2.829,
+      "seam_diff_char": 3.118,
+      "chroma_max_std": 1.084,
+      "fg_variant": "fg"
     }
   }
 }

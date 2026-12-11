@@ -60,5 +60,25 @@
       "space": "desk",
       "label": "tasting_notebook"
     }
-  ]
+  ],
+  "videos": {
+    "day": {
+      "file": "bg_day_loop.mp4",
+      "frames": 96,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "size_bytes": 156882,
+      "seam_diff": 0.101
+    },
+    "evening": {
+      "file": "bg_evening_loop.mp4",
+      "frames": 96,
+      "fps": 24,
+      "width": 1280,
+      "height": 720,
+      "size_bytes": 154818,
+      "seam_diff": 0.157
+    }
+  }
 }
