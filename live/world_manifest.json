@@ -62,8 +62,10 @@
       ]
     },
     "sloan": {
-      "version": 3,
+      "v": 5,
+      "version": 5,
       "files": [
+        "arm_teacup.webp",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
