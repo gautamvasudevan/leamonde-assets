@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -116,15 +116,15 @@
   "poses": {},
   "skeleton": {
     "shoulder": {
-      "x": 606,
-      "y": 668
+      "x": 595,
+      "y": 657
     },
     "upper_arm": {
       "pivot": {
         "x": 100,
         "y": 64
       },
-      "length": 228
+      "length": 222
     },
     "forearm": {
       "pivot": {
@@ -135,19 +135,19 @@
     },
     "hand_prop": {
       "pivot": {
-        "x": 138,
-        "y": 278
+        "x": 139,
+        "y": 282
       }
     },
     "clip_y": 922,
     "rest": {
       "shoulder_deg": -2,
-      "elbow_deg": 96,
-      "wrist_deg": -58
+      "elbow_deg": 114,
+      "wrist_deg": -44
     },
     "actions": {
       "teacup": {
-        "shoulder_deg": -11,
+        "shoulder_deg": -10,
         "elbow_deg": 164,
         "wrist_deg": 0,
         "lift_ms": 740,
@@ -159,9 +159,9 @@
         "fg_layer": "fg"
       },
       "gesture": {
-        "shoulder_deg": -7,
-        "elbow_deg": 132,
-        "wrist_deg": -22,
+        "shoulder_deg": -6,
+        "elbow_deg": 136,
+        "wrist_deg": -18,
         "lift_ms": 520,
         "lower_ms": 500,
         "min_hold_ms": 1800,
