@@ -62,7 +62,7 @@
       ]
     },
     "sloan": {
-      "version": 2,
+      "version": 3,
       "files": [
         "face_atlas.webp",
         "hair_front.webp",
