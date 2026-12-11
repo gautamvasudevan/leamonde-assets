@@ -2,7 +2,7 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 10,
+      "v": 11,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -28,7 +28,7 @@
       "version": 9
     },
     "margaux": {
-      "v": 8,
+      "v": 9,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -63,7 +63,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 4
+      "v": 5
     },
     "tazza": {
       "version": 2,
@@ -112,7 +112,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 4
+      "v": 5
     },
     "sterling": {
       "version": 1,
@@ -128,7 +128,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 5
+      "v": 6
     },
     "rudolph": {
       "version": 2,
