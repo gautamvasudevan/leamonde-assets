@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -114,99 +114,7 @@
     }
   },
   "poses": {},
-  "skeleton": {
-    "shoulder": {
-      "x": 595,
-      "y": 657
-    },
-    "upper_arm": {
-      "pivot": {
-        "x": 100,
-        "y": 64
-      },
-      "length": 222
-    },
-    "forearm": {
-      "pivot": {
-        "x": 90,
-        "y": 56
-      },
-      "length": 136
-    },
-    "hand_prop": {
-      "pivot": {
-        "x": 139,
-        "y": 282
-      }
-    },
-    "clip_y": 922,
-    "rest": {
-      "shoulder_deg": -2,
-      "elbow_deg": 114,
-      "wrist_deg": -44
-    },
-    "actions": {
-      "teacup": {
-        "shoulder_deg": -10,
-        "elbow_deg": 164,
-        "wrist_deg": 0,
-        "lift_ms": 740,
-        "lower_ms": 680,
-        "min_hold_ms": 2800,
-        "sway_wrist_deg": 2.4,
-        "sway_shoulder_deg": 0.8,
-        "sway_period_ms": 3000,
-        "fg_layer": "fg"
-      },
-      "gesture": {
-        "shoulder_deg": -6,
-        "elbow_deg": 136,
-        "wrist_deg": -18,
-        "lift_ms": 520,
-        "lower_ms": 500,
-        "min_hold_ms": 1800,
-        "sway_wrist_deg": 3.4,
-        "sway_shoulder_deg": 1.0,
-        "sway_period_ms": 2100,
-        "fg_layer": "fg"
-      }
-    }
-  },
-  "arms": {
-    "teacup": {
-      "pivot": {
-        "x": 612,
-        "y": 932
-      },
-      "rest_deg": -10,
-      "rest_dx": -18,
-      "rest_dy": 285,
-      "rest_sx": 1.02,
-      "rest_sy": 0.64,
-      "hold_deg": 0,
-      "hold_dx": 0,
-      "hold_dy": 0,
-      "hold_sx": 1.0,
-      "hold_sy": 1.0,
-      "sway_deg": 2.0,
-      "sway_period_ms": 2800,
-      "lift_ms": 680,
-      "lower_ms": 620,
-      "min_hold_ms": 2600,
-      "clip_y": 922,
-      "fg_layer": "fg",
-      "station": "desk"
-    }
-  },
   "sequences": {
-    "teacup": {
-      "frames": 9,
-      "frame_ms": 42,
-      "live_head": true,
-      "fg_layer": "fg",
-      "min_hold_ms": 2400,
-      "station": "desk"
-    },
     "gesture": {
       "frames": 4,
       "frame_ms": 80,
