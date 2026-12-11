@@ -64,10 +64,10 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 5
+      "v": 7
     },
     "sloan": {
-      "v": 13,
+      "v": 15,
       "version": 9,
       "files": [
         "act1.mp4",
@@ -163,7 +163,7 @@
         "room.json",
         "window_mask.png"
       ],
-      "v": 3
+      "v": 5
     },
     "sloan-studio": {
       "version": 1,
@@ -177,7 +177,7 @@
         "room.json",
         "window_mask.png"
       ],
-      "v": 2
+      "v": 4
     },
     "scout-atelier": {
       "version": 1,
