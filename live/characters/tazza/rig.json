@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "character": "tazza",
   "default_room": "tazza-coffee-bar",
   "width": 768,
@@ -226,7 +226,7 @@
       "chroma_max_std": 1.134,
       "fg_variant": "fg",
       "track_file": "call_track.json",
-      "mean_jitter_px": 0.123
+      "mean_jitter_px": 0.141
     }
   }
 }

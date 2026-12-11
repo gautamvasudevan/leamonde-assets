@@ -64,10 +64,10 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 2
+      "v": 3
     },
     "sloan": {
-      "v": 10,
+      "v": 11,
       "version": 9,
       "files": [
         "act1.mp4",

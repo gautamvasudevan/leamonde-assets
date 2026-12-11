@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -216,7 +216,7 @@
       "chroma_max_std": 1.141,
       "fg_variant": "fg",
       "track_file": "call_track.json",
-      "mean_jitter_px": 0.332
+      "mean_jitter_px": 0.162
     }
   }
 }
