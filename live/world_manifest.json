@@ -27,7 +27,7 @@
       "version": 9
     },
     "margaux": {
-      "v": 4,
+      "v": 5,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -127,7 +127,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 2
+      "v": 3
     },
     "rudolph": {
       "version": 2,
