@@ -62,17 +62,21 @@
       ]
     },
     "sloan": {
-      "v": 6,
-      "version": 6,
+      "v": 7,
+      "version": 7,
       "files": [
         "arm_teacup.webp",
+        "bone_forearm.webp",
+        "bone_hand_prop.webp",
+        "bone_upper_arm.webp",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "torso_core.webp"
       ]
     },
     "scout": {
