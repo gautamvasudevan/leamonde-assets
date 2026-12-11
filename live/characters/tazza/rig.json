@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "character": "tazza",
   "default_room": "tazza-coffee-bar",
   "width": 768,
@@ -62,55 +62,82 @@
       "kind": "mouth",
       "sx": 776,
       "sy": 8,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 114,
-      "w": 128,
-      "h": 62,
-      "dx": 323,
-      "dy": 351
+      "w": 152,
+      "h": 80,
+      "dx": 311,
+      "dy": 355
+    },
+    "aroma_appreciate": {
+      "kind": "eye",
+      "sx": 8,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 294,
+      "dy": 230
+    },
+    "dialin_focus": {
+      "kind": "eye",
+      "sx": 200,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 294,
+      "dy": 230
+    },
+    "charming_wink": {
+      "kind": "eye",
+      "sx": 392,
+      "sy": 220,
+      "w": 184,
+      "h": 98,
+      "dx": 294,
+      "dy": 230
     }
   },
   "poses": {},
@@ -132,6 +159,74 @@
       "fg_layer": "fg",
       "min_hold_ms": 1700,
       "station": "desk"
+    }
+  },
+  "bearded": true,
+  "videos": {
+    "act1": {
+      "file": "act1.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 278,
+      "crop_y": 0,
+      "crop_w": 794,
+      "crop_h": 720,
+      "draw_h": 903,
+      "char_x": 301,
+      "char_y": -93,
+      "head_top_norm": 0.13477,
+      "size_bytes": 724906,
+      "seam_diff_all": 3.663,
+      "seam_diff_char": 3.909,
+      "chroma_max_std": 1.006,
+      "fg_variant": "fg_no_kettle"
+    },
+    "act2": {
+      "file": "act2.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 338,
+      "crop_y": 0,
+      "crop_w": 606,
+      "crop_h": 720,
+      "draw_h": 903,
+      "char_x": 301,
+      "char_y": -93,
+      "head_top_norm": 0.13477,
+      "size_bytes": 828743,
+      "seam_diff_all": 3.113,
+      "seam_diff_char": 4.015,
+      "chroma_max_std": 1.135,
+      "fg_variant": "fg_no_cup"
+    },
+    "call_loop": {
+      "file": "call_loop.mp4",
+      "stacked_alpha": true,
+      "frames": 96,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 352,
+      "crop_y": 0,
+      "crop_w": 592,
+      "crop_h": 720,
+      "draw_h": 903,
+      "char_x": 301,
+      "char_y": -93,
+      "head_top_norm": 0.13477,
+      "size_bytes": 372238,
+      "seam_diff_all": 2.902,
+      "seam_diff_char": 3.727,
+      "chroma_max_std": 1.134,
+      "fg_variant": "fg",
+      "track_file": "call_track.json",
+      "mean_jitter_px": 0.123
     }
   }
 }

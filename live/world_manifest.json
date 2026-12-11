@@ -53,23 +53,33 @@
     "tazza": {
       "version": 2,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
         "torso.webp"
-      ]
+      ],
+      "v": 2
     },
     "sloan": {
-      "v": 9,
+      "v": 10,
       "version": 9,
       "files": [
+        "act1.mp4",
+        "act2.mp4",
+        "call_loop.mp4",
+        "call_track.json",
         "face_atlas.webp",
         "hair_front.webp",
         "head.webp",
         "rig.json",
         "seq_gesture.webp",
+        "seq_teacup.webp",
         "torso.webp"
       ]
     },
@@ -144,20 +154,30 @@
       "version": 1,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
-        "room.json"
-      ]
+        "fg_no_cup.webp",
+        "fg_no_kettle.webp",
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     },
     "sloan-studio": {
       "version": 1,
       "files": [
         "bg_day.webp",
+        "bg_day_loop.mp4",
         "bg_evening.webp",
+        "bg_evening_loop.mp4",
         "fg.webp",
         "fg_no_cup.webp",
-        "room.json"
-      ]
+        "room.json",
+        "window_mask.png"
+      ],
+      "v": 2
     },
     "scout-atelier": {
       "version": 1,
