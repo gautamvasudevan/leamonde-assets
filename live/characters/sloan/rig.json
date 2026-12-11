@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -210,13 +210,13 @@
       "char_x": 284,
       "char_y": -133,
       "head_top_norm": 0.1709,
-      "size_bytes": 359795,
-      "seam_diff_all": 2.696,
-      "seam_diff_char": 2.9,
-      "chroma_max_std": 1.056,
+      "size_bytes": 388472,
+      "seam_diff_all": 2.407,
+      "seam_diff_char": 2.698,
+      "chroma_max_std": 1.52,
       "fg_variant": "fg",
       "track_file": "call_track.json",
-      "mean_jitter_px": 0.077
+      "mean_jitter_px": 0.101
     }
   }
 }

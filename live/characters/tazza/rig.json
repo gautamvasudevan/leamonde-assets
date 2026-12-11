@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "character": "tazza",
   "default_room": "tazza-coffee-bar",
   "width": 768,
@@ -62,55 +62,55 @@
       "kind": "mouth",
       "sx": 776,
       "sy": 8,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 114,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 114,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 114,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 114,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 114,
-      "w": 152,
-      "h": 80,
-      "dx": 311,
-      "dy": 355
+      "w": 116,
+      "h": 66,
+      "dx": 329,
+      "dy": 357
     },
     "aroma_appreciate": {
       "kind": "eye",
@@ -208,25 +208,25 @@
     "call_loop": {
       "file": "call_loop.mp4",
       "stacked_alpha": true,
-      "frames": 96,
+      "frames": 144,
       "fps": 24,
       "video_w": 1280,
       "video_h": 720,
-      "crop_x": 352,
+      "crop_x": 348,
       "crop_y": 0,
-      "crop_w": 592,
+      "crop_w": 596,
       "crop_h": 720,
       "draw_h": 903,
       "char_x": 301,
       "char_y": -93,
       "head_top_norm": 0.13477,
-      "size_bytes": 372238,
-      "seam_diff_all": 2.902,
-      "seam_diff_char": 3.727,
-      "chroma_max_std": 1.134,
+      "size_bytes": 593683,
+      "seam_diff_all": 3.02,
+      "seam_diff_char": 3.954,
+      "chroma_max_std": 1.37,
       "fg_variant": "fg",
       "track_file": "call_track.json",
-      "mean_jitter_px": 0.141
+      "mean_jitter_px": 0.039
     }
   }
 }

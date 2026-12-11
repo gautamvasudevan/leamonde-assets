@@ -72,8 +72,8 @@
       "fps": 24,
       "width": 1280,
       "height": 720,
-      "size_bytes": 94119,
-      "seam_diff": 0.159
+      "size_bytes": 87549,
+      "seam_diff": 0.088
     },
     "evening": {
       "file": "bg_evening_loop.mp4",
@@ -81,8 +81,8 @@
       "fps": 24,
       "width": 1280,
       "height": 720,
-      "size_bytes": 109965,
-      "seam_diff": 0.2
+      "size_bytes": 93479,
+      "seam_diff": 0.067
     }
   }
 }
