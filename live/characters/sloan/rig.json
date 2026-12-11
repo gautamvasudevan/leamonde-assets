@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -198,25 +198,25 @@
     "call_loop": {
       "file": "call_loop.mp4",
       "stacked_alpha": true,
-      "frames": 96,
+      "frames": 144,
       "fps": 24,
       "video_w": 1280,
       "video_h": 720,
-      "crop_x": 398,
+      "crop_x": 396,
       "crop_y": 0,
-      "crop_w": 546,
+      "crop_w": 532,
       "crop_h": 720,
       "draw_h": 948,
       "char_x": 284,
       "char_y": -133,
       "head_top_norm": 0.1709,
-      "size_bytes": 379030,
-      "seam_diff_all": 2.424,
-      "seam_diff_char": 3.107,
-      "chroma_max_std": 1.141,
+      "size_bytes": 359795,
+      "seam_diff_all": 2.696,
+      "seam_diff_char": 2.9,
+      "chroma_max_std": 1.056,
       "fg_variant": "fg",
       "track_file": "call_track.json",
-      "mean_jitter_px": 0.162
+      "mean_jitter_px": 0.077
     }
   }
 }
