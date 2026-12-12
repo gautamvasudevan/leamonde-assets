@@ -324,5 +324,6 @@
       "track_file": "robot_track.json",
       "mean_jitter_px": 0.0
     }
-  }
+  },
+  "atlas_scale": 2
 }

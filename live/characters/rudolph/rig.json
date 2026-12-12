@@ -233,5 +233,6 @@
       "chroma_max_std": 1.372,
       "fg_variant": "fg"
     }
-  }
+  },
+  "atlas_scale": 2
 }

@@ -438,5 +438,6 @@
       "track_file": "act2_call_track.json",
       "allow_lip_sync": true
     }
-  }
+  },
+  "atlas_scale": 2
 }

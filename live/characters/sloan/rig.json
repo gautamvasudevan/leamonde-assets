@@ -218,5 +218,6 @@
       "track_file": "call_track.json",
       "mean_jitter_px": 0.112
     }
-  }
+  },
+  "atlas_scale": 2
 }
