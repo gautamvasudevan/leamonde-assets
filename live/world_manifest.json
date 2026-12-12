@@ -28,10 +28,12 @@
       "version": 9
     },
     "margaux": {
-      "v": 12,
+      "v": 13,
       "files": [
         "act1.mp4",
+        "act1_track.json",
         "act2.mp4",
+        "act2_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -45,12 +47,20 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
-      "version": 5
+      "version": 6
     },
     "cookie": {
-      "version": 2,
+      "version": 3,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -63,7 +73,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 6
+      "v": 7
     },
     "tazza": {
       "version": 2,
