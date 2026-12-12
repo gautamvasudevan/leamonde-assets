@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "character": "sloan",
   "default_room": "sloan-studio",
   "width": 768,
@@ -62,55 +62,55 @@
       "kind": "mouth",
       "sx": 776,
       "sy": 8,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 114,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 114,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 114,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 114,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 114,
-      "w": 148,
-      "h": 70,
-      "dx": 292,
-      "dy": 459
+      "w": 108,
+      "h": 78,
+      "dx": 312,
+      "dy": 453
     },
     "eye_spatial_appraise": {
       "kind": "eye",

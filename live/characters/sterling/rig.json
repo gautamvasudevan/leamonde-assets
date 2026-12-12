@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "character": "sterling",
   "default_room": "sterling-study",
   "width": 768,
@@ -63,54 +63,54 @@
       "sx": 776,
       "sy": 8,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 114,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 114,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 114,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 114,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 114,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 330,
-      "dy": 383
+      "dy": 377
     },
     "brow_mayfair_cool": {
       "kind": "eye",
