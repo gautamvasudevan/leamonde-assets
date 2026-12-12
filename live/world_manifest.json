@@ -2,7 +2,7 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 11,
+      "v": 12,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -28,7 +28,7 @@
       "version": 9
     },
     "margaux": {
-      "v": 10,
+      "v": 11,
       "files": [
         "act1.mp4",
         "act2.mp4",
@@ -112,7 +112,7 @@
         "seq_teacup.webp",
         "torso.webp"
       ],
-      "v": 5
+      "v": 6
     },
     "sterling": {
       "version": 1,
@@ -149,7 +149,7 @@
   },
   "rooms": {
     "aida-study": {
-      "v": 6,
+      "v": 7,
       "files": [
         "bg_day.webp",
         "bg_day_loop.mp4",
@@ -163,7 +163,7 @@
       ]
     },
     "margaux-bistro": {
-      "v": 2,
+      "v": 3,
       "files": [
         "bg_day.webp",
         "bg_day_loop.mp4",
@@ -227,10 +227,11 @@
         "bg_evening.webp",
         "bg_evening_loop.mp4",
         "fg.webp",
+        "fg_no_pen.webp",
         "room.json",
         "window_mask.png"
       ],
-      "v": 3
+      "v": 4
     },
     "sterling-study": {
       "version": 1,

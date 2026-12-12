@@ -230,7 +230,7 @@
       "seam_diff_all": 3.487,
       "seam_diff_char": 3.731,
       "chroma_max_std": 1.111,
-      "fg_variant": "fg"
+      "fg_variant": "fg_no_pen"
     }
   }
 }
