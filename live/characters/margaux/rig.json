@@ -266,7 +266,8 @@
       "trans_in": "trans_call_to_act1",
       "trans_out": "trans_act1_to_call",
       "track_file": "act1_track.json",
-      "allow_lip_sync": true
+      "allow_lip_sync": true,
+      "call_loop_key": "act1_call"
     },
     "act2": {
       "file": "act2.mp4",
@@ -292,7 +293,8 @@
       "trans_in": "trans_call_to_act2",
       "trans_out": "trans_act2_to_call",
       "track_file": "act2_track.json",
-      "allow_lip_sync": true
+      "allow_lip_sync": true,
+      "call_loop_key": "act2_call"
     },
     "trans_call_to_act1": {
       "file": "trans_call_to_act1.mp4",
@@ -389,6 +391,52 @@
       "over_fg": true,
       "fg_glass_over": true,
       "track_file": "trans_act2_to_call_track.json"
+    },
+    "act1_call": {
+      "file": "act1_call.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 248,
+      "crop_y": 0,
+      "crop_w": 696,
+      "crop_h": 720,
+      "draw_h": 1005,
+      "char_x": 263,
+      "char_y": -185,
+      "head_top_norm": 0.21289,
+      "size_bytes": 559077,
+      "seam_diff_all": 3.02,
+      "seam_diff_char": 2.868,
+      "chroma_max_std": 1.234,
+      "fg_variant": "fg_no_cup",
+      "track_file": "act1_call_track.json",
+      "allow_lip_sync": true
+    },
+    "act2_call": {
+      "file": "act2_call.mp4",
+      "stacked_alpha": true,
+      "frames": 144,
+      "fps": 24,
+      "video_w": 1280,
+      "video_h": 720,
+      "crop_x": 298,
+      "crop_y": 0,
+      "crop_w": 662,
+      "crop_h": 720,
+      "draw_h": 1005,
+      "char_x": 263,
+      "char_y": -185,
+      "head_top_norm": 0.21289,
+      "size_bytes": 637755,
+      "seam_diff_all": 2.651,
+      "seam_diff_char": 3.04,
+      "chroma_max_std": 1.25,
+      "fg_variant": "fg_no_pen",
+      "track_file": "act2_call_track.json",
+      "allow_lip_sync": true
     }
   }
 }

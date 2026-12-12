@@ -28,11 +28,15 @@
       "version": 9
     },
     "margaux": {
-      "v": 13,
+      "v": 14,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act1_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "act2_track.json",
         "call_loop.mp4",
         "call_track.json",
@@ -57,7 +61,7 @@
         "trans_call_to_act2.mp4",
         "trans_call_to_act2_track.json"
       ],
-      "version": 6
+      "version": 7
     },
     "cookie": {
       "version": 3,
