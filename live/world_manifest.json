@@ -2,10 +2,13 @@
   "version": 1,
   "characters": {
     "aida": {
-      "v": 14,
+      "v": 15,
       "files": [
         "act1.mp4",
+        "act1_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -23,7 +26,15 @@
         "robot_track.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
       "version": 9
     },
@@ -67,7 +78,11 @@
       "version": 3,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -75,14 +90,24 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
-      "v": 8
+      "v": 9
     },
     "tazza": {
       "version": 2,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act2.mp4",
         "call_loop.mp4",
         "call_track.json",
@@ -91,16 +116,24 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json"
       ],
-      "v": 9
+      "v": 10
     },
     "sloan": {
-      "v": 19,
+      "v": 20,
       "version": 9,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -109,14 +142,25 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ]
     },
     "scout": {
       "version": 1,
       "files": [
         "act1.mp4",
+        "act1_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -124,15 +168,27 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
-      "v": 7
+      "v": 8
     },
     "sterling": {
       "version": 1,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -140,15 +196,27 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
-      "v": 8
+      "v": 9
     },
     "rudolph": {
       "version": 2,
       "files": [
         "act1.mp4",
+        "act1_call.mp4",
+        "act1_call_track.json",
         "act2.mp4",
+        "act2_call.mp4",
+        "act2_call_track.json",
         "call_loop.mp4",
         "call_track.json",
         "face_atlas.webp",
@@ -156,9 +224,17 @@
         "rig.json",
         "seq_gesture.webp",
         "seq_teacup.webp",
-        "torso.webp"
+        "torso.webp",
+        "trans_act1_to_call.mp4",
+        "trans_act1_to_call_track.json",
+        "trans_act2_to_call.mp4",
+        "trans_act2_to_call_track.json",
+        "trans_call_to_act1.mp4",
+        "trans_call_to_act1_track.json",
+        "trans_call_to_act2.mp4",
+        "trans_call_to_act2_track.json"
       ],
-      "v": 4
+      "v": 5
     }
   },
   "rooms": {
