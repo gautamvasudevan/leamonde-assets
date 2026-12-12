@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "character": "margaux",
   "default_room": "margaux-bistro",
   "width": 768,
@@ -75,54 +75,54 @@
       "sx": 776,
       "sy": 8,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "speak_open": {
       "kind": "mouth",
       "sx": 8,
       "sy": 231,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "speak_wide": {
       "kind": "mouth",
       "sx": 200,
       "sy": 231,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "speak_oo": {
       "kind": "mouth",
       "sx": 392,
       "sy": 231,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "speak_ee": {
       "kind": "mouth",
       "sx": 584,
       "sy": 231,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "speak_fv": {
       "kind": "mouth",
       "sx": 776,
       "sy": 231,
       "w": 108,
-      "h": 72,
+      "h": 78,
       "dx": 317,
-      "dy": 472
+      "dy": 466
     },
     "brow_arched_skeptic": {
       "kind": "eye",
