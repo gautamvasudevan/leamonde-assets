@@ -47,9 +47,9 @@
       "created_at": "2026-12-12"
     },
     {
-      "id": "v03_wine_loupe",
-      "file": "v03_wine_loupe.mp4",
-      "poster": "v03_wine_loupe_poster.jpg",
+      "id": "v03_boxed_wine",
+      "file": "v03_boxed_wine.mp4",
+      "poster": "v03_boxed_wine_poster.jpg",
       "room": "margaux-bistro",
       "room_label": "Bistro",
       "characters": [
@@ -66,7 +66,7 @@
       "tags": [
         "mischief"
       ],
-      "created_at": "2026-12-12"
+      "created_at": "2026-12-13"
     },
     {
       "id": "v04_lucite_catwalk",
@@ -136,7 +136,7 @@
         "seasonal",
         "mischief"
       ],
-      "created_at": "2026-12-12"
+      "created_at": "2026-12-13"
     },
     {
       "id": "v07_coupon_clipper",
