@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "vignettes": [
+    {
+      "id": "v01_6000k_prank",
+      "file": "v01_6000k_prank.mp4",
+      "poster": "v01_6000k_prank_poster.jpg",
+      "room": "sloan-studio",
+      "room_label": "Studio",
+      "characters": [
+        "sloan",
+        "sterling"
+      ],
+      "label": "Sloan & Sterling \u00b7 Studio",
+      "season": "any",
+      "phases": [
+        "morning",
+        "midday",
+        "golden",
+        "evening"
+      ],
+      "tags": [
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v02_instant_coffee",
+      "file": "v02_instant_coffee.mp4",
+      "poster": "v02_instant_coffee_poster.jpg",
+      "room": "tazza-coffee-bar",
+      "room_label": "Coffee Bar",
+      "characters": [
+        "tazza",
+        "cookie"
+      ],
+      "label": "Tazza & Cookie \u00b7 Coffee Bar",
+      "season": "any",
+      "phases": [
+        "morning",
+        "midday",
+        "golden"
+      ],
+      "tags": [
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v03_wine_loupe",
+      "file": "v03_wine_loupe.mp4",
+      "poster": "v03_wine_loupe_poster.jpg",
+      "room": "margaux-bistro",
+      "room_label": "Bistro",
+      "characters": [
+        "margaux",
+        "scout"
+      ],
+      "label": "Margaux & Scout \u00b7 Bistro",
+      "season": "any",
+      "phases": [
+        "midday",
+        "golden",
+        "evening"
+      ],
+      "tags": [
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v04_lucite_catwalk",
+      "file": "v04_lucite_catwalk.mp4",
+      "poster": "v04_lucite_catwalk_poster.jpg",
+      "room": "cookie-kitchen",
+      "room_label": "Kitchen",
+      "characters": [
+        "cookie",
+        "aida"
+      ],
+      "label": "Cookie & Aida \u00b7 Kitchen",
+      "season": "any",
+      "phases": [
+        "morning",
+        "midday",
+        "golden",
+        "evening"
+      ],
+      "tags": [
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v05_gift_heist",
+      "file": "v05_gift_heist.mp4",
+      "poster": "v05_gift_heist_poster.jpg",
+      "room": "rudolph-study",
+      "room_label": "Gift Study",
+      "characters": [
+        "rudolph",
+        "margaux"
+      ],
+      "label": "Rudolph & Margaux \u00b7 Gift Study",
+      "season": "winter_holidays",
+      "phases": [
+        "morning",
+        "midday",
+        "golden",
+        "evening"
+      ],
+      "tags": [
+        "seasonal",
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v06_whipped_cream",
+      "file": "v06_whipped_cream.mp4",
+      "poster": "v06_whipped_cream_poster.jpg",
+      "room": "cookie-kitchen",
+      "room_label": "Kitchen",
+      "characters": [
+        "cookie",
+        "tazza"
+      ],
+      "label": "Cookie & Tazza \u00b7 Kitchen",
+      "season": "winter_holidays",
+      "phases": [
+        "morning",
+        "midday",
+        "golden"
+      ],
+      "tags": [
+        "seasonal",
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v07_coupon_clipper",
+      "file": "v07_coupon_clipper.mp4",
+      "poster": "v07_coupon_clipper_poster.jpg",
+      "room": "sterling-study",
+      "room_label": "Study",
+      "characters": [
+        "sterling",
+        "scout"
+      ],
+      "label": "Sterling & Scout \u00b7 Study",
+      "season": "any",
+      "phases": [
+        "morning",
+        "midday",
+        "golden",
+        "evening"
+      ],
+      "tags": [
+        "mischief"
+      ],
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "v08_morning_cortado",
+      "file": "v08_morning_cortado.mp4",
+      "poster": "v08_morning_cortado_poster.jpg",
+      "room": "tazza-coffee-bar",
+      "room_label": "Coffee Bar",
+      "characters": [
+        "tazza",
+        "aida"
+      ],
+      "label": "Tazza & Aida \u00b7 Coffee Bar",
+      "season": "any",
+      "phases": [
+        "morning",
+        "midday"
+      ],
+      "tags": [
+        "craft"
+      ],
+      "created_at": "2026-12-12"
+    }
+  ]
+}
